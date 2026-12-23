@@ -1,4 +1,5 @@
 {
   "own": ["app.js"],
-  "tests": [{ "for": [""], "run": "node --test" }]
+  "tests": [{ "for": [""], "run": "node --test" }],
+  "pages": { "list": [{ "path": "index.html" }] }
 }
