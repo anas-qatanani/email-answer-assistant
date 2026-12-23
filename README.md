@@ -1,22 +1,23 @@
 # Email answer assistant
 
-Customer emails, answered from the firm's own documents. Small AI models run on one laptop: they sort each email, find the answer in the price list and terms, write a draft, and check it. When they are not sure, a person decides. No email leaves the computer.
+Explore 100 recorded customer emails in English and Swedish. Pick a message to see what the assistant did and why. The original run used local models on a laptop. This page replays the results without calling a model or sending any email.
 
 **Try it:** https://anas-qatanani.github.io/email-answer-assistant/
 
-**Watch it (32 s):** [demo.mp4](https://anas-qatanani.github.io/email-answer-assistant/demo.mp4)
+**Original interface (32 s):** [demo.mp4](https://anas-qatanani.github.io/email-answer-assistant/demo.mp4)
 
 The firm (Älvkant Industridelar AB), the people and all 100 emails are made up. No client data.
 
 ## Result on 100 test emails
 
-| Sure bar | Machine handled | Wrong | To a person |
-|---|---|---|---|
-| 0.6 | 62 | 0 | 38 |
-| 0.7 (default) | 59 | 0 | 41 |
-| 0.8 | 52 | 0 | 48 |
+| Confidence threshold | Drafts | Orders routed | Skipped | Human review |
+|---|---:|---:|---:|---:|
+| 0.6 | 34 | 17 | 11 | 38 |
+| 0.7 (default) | 33 | 16 | 10 | 41 |
+| 0.8 | 29 | 16 | 7 | 48 |
 
-- **0 wrong** at every sure bar. The machine acts only when it is sure; everything else goes to a person.
+At the default threshold, 85 of 100 decisions matched the expected action. The other 15 went to a person even though the test expected an automated action. All 59 automated decisions matched their labels. This measures routing, not the accuracy of every sentence in a draft. A person still decides whether to send a reply.
+
 - Sorting right: 91/100. Right document found first: 38/42.
 - The whole run takes about 6 minutes on a 16 GB laptop.
 
@@ -27,7 +28,7 @@ The firm (Älvkant Industridelar AB), the people and all 100 emails are made up.
 3. **Write.** A writer model (Gemma 4 E4B) drafts the reply from those parts only, in the customer's language (Swedish or English).
 4. **Check.** The decision model checks that every price, time and number in the draft is in the sources. If not, a person takes it.
 
-Below the **sure bar**, a person decides. Orders go to the order flow ([order email → sheet](https://anas-qatanani.github.io/order-email-to-sheet/)); complaints always go to a person.
+Below the **confidence threshold**, a person decides. Orders go to the order flow ([order email → sheet](https://anas-qatanani.github.io/order-email-to-sheet/)); complaints always go to a person.
 
 ## How it was built
 
