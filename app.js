@@ -32,7 +32,6 @@ function update(){
   el('filter').value=filter;
   el('summary').innerHTML=`<b>${counts.all-counts.person}</b> handled &nbsp;·&nbsp; <b>${counts.person}</b> for review &nbsp;·&nbsp; <b>${errors}</b> errors in handled routes`;
   el('bar').style.setProperty('--split',pct(counts.person/counts.all));
-  el('metrics').textContent=`${counts.draft} drafts, ${counts.order} orders, ${counts.skip} skipped and ${counts.person} routed to people. Across all four routes, ${correct} of 100 decisions matched the test labels. The expected source was retrieved in 38 of 42 source tests.`;
   const q=el('search').value.toLowerCase().trim();
   visible=runs.filter(x=>(filter==='all'||decision(x)[0]===filter)&&[x.email.frm,x.email.subj,x.email.body].some(s=>s.toLowerCase().includes(q)));
   if(!visible.includes(current)) current=visible[0];
