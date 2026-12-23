@@ -58,7 +58,7 @@ summary::marker{color:var(--accent)}
 summary small{float:right}
 .results{border:0;margin:10px 0}
 .results p{margin:6px 0 14px;max-width:82ch}
-footer{padding:20px 0 28px;border-top:1px solid var(--line);font-size:14px}
+footer{padding:20px 0 28px;font-size:14px}
 @media(max-width:980px){.workspace{grid-template-columns:35% 1fr}.tools .row{flex-wrap:wrap}}
 @media(max-width:760px){
 .wrap{width:92%}header .wrap{height:54px}nav{gap:8px}nav a{font-size:12px}
