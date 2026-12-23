@@ -89,7 +89,7 @@ el('list').onclick=event=>{
  const item=event.target.closest('button');
  if(item){current=visible[Number(item.dataset.index)];show(true)}
 };
-el('theme').onclick=()=>document.body.classList.toggle('dark');
+el('theme').onclick=()=>{el('theme').textContent=document.body.classList.toggle('dark')?'Light':'Dark'};
 el('filter').onchange=e=>{filter=e.target.value;update()};
 el('threshold').onchange=el('search').oninput=update;
 update();
