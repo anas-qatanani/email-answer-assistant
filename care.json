@@ -1,0 +1,4 @@
+{
+  "own": ["app.js"],
+  "tests": [{ "for": [""], "run": "node --test" }]
+}
