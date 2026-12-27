@@ -1,5 +1,5 @@
 # docker compose up --build   -> dashboard on http://localhost:3000, Prometheus on http://localhost:9090
-# docker compose run --rm -e SURE=0.6 metrics python run.py emails-100.json   -> run all emails again (needs Ollama on the host)
+# docker compose run --rm metrics python run.py emails-100.json   -> run all emails again (needs Ollama on the host)
 services:
   metrics:
     build: .

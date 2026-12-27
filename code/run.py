@@ -1,13 +1,13 @@
 """Run every sample email through the full assistant in phases, save results/latest.json and a row per email in SQL, print a score card.
 One model in memory at a time (decide all -> find all -> write all -> check all), so a 16 GB Mac with
-other apps open stays responsive. Usage: SURE=0.6 python3 run.py [emails-100.json]
-(0.6 is the lowest threshold in the score card, so every draft it may need exists)."""
-import json, re, subprocess, sys, time
+other apps open stays responsive. Usage: python3 run.py [emails-100.json]"""
+import json, re, subprocess, sys, time, urllib.request
 from collections import Counter
 from pathlib import Path
 import assistant as a, store
 
 HERE = Path(__file__).parent
+BARS = (0.6, 0.7, 0.8)  # thresholds in the score card; the run uses the lowest, so every draft a card needs exists
 SRC = sys.argv[1] if len(sys.argv) > 1 else "emails-100.json"
 
 
@@ -31,15 +31,20 @@ def guard(where):  # level 2 is sticky on this Mac with one model loaded; stop o
         unload_all(); sys.exit(f"stop: memory pressure {p}, free {f}% at {where}")
 
 
+def drop(model):  # over HTTP, so it also works from Docker; other servers than Ollama manage their own memory
+    try: urllib.request.urlopen(urllib.request.Request(a.OLLAMA + "/api/generate", json.dumps({"model": model, "keep_alive": 0}).encode(), {"Content-Type": "application/json"}), timeout=30).close()
+    except OSError: pass
+
+
 def unload(model):
-    sh("ollama", "stop", model)
+    drop(model)
     for _ in range(30):  # wait until macOS has the memory back
         if pressure() == 1: return
         time.sleep(2)
 
 
 def unload_all():
-    for m in (a.DECIDER, a.WRITER, a.EMBEDDER): sh("ollama", "stop", m)
+    for m in (a.DECIDER, a.WRITER, a.EMBEDDER): drop(m)
 
 
 def expected_action(e):
@@ -54,7 +59,7 @@ if SRC == "--rescore":  # re-route the saved answers after a rule change; no mod
     emails = [x["email"] for x in saved]; R = {x["email"]["id"]: x["result"] for x in saved}
 else:
     emails = json.loads((HERE / SRC).read_text()); R = {e["id"]: {"seconds": {}} for e in emails}
-    guard("start")
+    a.SURE = min(BARS); guard("start")
     for e in emails:                                     # phase 1: decider only
         guard(f"decide {e['id']}"); t = time.time()
         R[e["id"]]["sort"] = a.sort_email(text(e)) | {"lang": a.language(e["subj"] + " " + e["body"])}
@@ -72,8 +77,7 @@ else:
         if r["action"] != "draft": continue
         guard(f"write {e['id']}"); t = time.time()
         r["src"] = "\n\n".join(f"[{h['id']}]\n{h['text']}" for h in r["hits"])
-        try: r["draft"] = a.chat_json(a.WRITER, a.WRITE_PROMPT.format(lang=r["sort"]["lang"]), f"EMAIL:\n{text(e)}\n\nSOURCES:\n{r['src']}")
-        except ValueError: r["draft"] = {"found": False, "error": "writer gave no JSON"}
+        r["draft"] = a.write(text(e), r["src"], r["sort"]["lang"])
         r["seconds"]["write_s"] = round(time.time() - t, 2)
         if not r["draft"].get("found", False): r["action"], r["why"] = "person", "documents do not answer it"
     unload(a.WRITER); print("written", flush=True)
@@ -112,7 +116,8 @@ for e in emails:
     if (r["draft"] or {}).get("found"): r["draft"]["draft"] = a.frame(r["draft"]["draft"], e["frm"], r["sort"]["lang"])
     out.append({"email": e, "result": r | {"want": want}})
     print(f"{e['id']:>3} {e['kind']:>9}->{r['sort']['kind']:<9} {r['sort']['confidence']:.2f} {r['action']:>6} (want {want:>6}) {r['why']}")
-score = dict(c, emails=len(emails), bars={str(b): card(b) for b in (0.6, 0.7, 0.8)}, decider=a.DECIDER, writer=a.WRITER, embedder=a.EMBEDDER,
+score = dict(c, emails=len(emails), bars={str(b): card(b) for b in BARS},
+             **{k: old["score"][k] if SRC == "--rescore" else m for k, m in (("decider", a.DECIDER), ("writer", a.WRITER), ("embedder", a.EMBEDDER))},
              seconds={k: round(sum(R[i]["seconds"].get(k, 0) for i in R), 1) for k in ("sort_s", "find_s", "write_s", "check_s")})
 data = {"finished_at": old["finished_at"] if SRC == "--rescore" else time.time(), "score": score, "runs": out}
 (HERE / "results").mkdir(exist_ok=True)

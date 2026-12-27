@@ -99,6 +99,17 @@ Reply with JSON only: {{"found": true|false, "draft": "the reply", "used": ["sou
 found = false if SOURCES do not answer the question; then the draft only says a colleague will reply soon."""
 
 
+def write(email_text, sources, lang):
+    """Ask the writer for a draft. An answer without a usable draft counts as "not found", so a person takes the email."""
+    try:
+        d = chat_json(WRITER, WRITE_PROMPT.format(lang=lang), f"EMAIL:\n{email_text}\n\nSOURCES:\n{sources}")
+    except ValueError:
+        return {"found": False, "error": "writer gave no JSON"}
+    if d.get("found") and not (isinstance(d.get("draft"), str) and d["draft"].strip()):
+        return {"found": False, "error": "writer gave no draft"}
+    return d
+
+
 SV = re.compile(r"[åäöÅÄÖ]|\b(hej|och|vi|ni|har|kan|är|på|för|med|vad|tack|kostar|hur|finns|vill|behöver)\b", re.I)
 
 
@@ -151,7 +162,7 @@ def answer(email, index, log_path=None):
     if action == "draft":
         t2 = time.time()
         src = "\n\n".join(f"[{h['id']}]\n{h['text']}" for h in hits)
-        draft = chat_json(WRITER, WRITE_PROMPT.format(lang=sort.get("lang", "en")), f"EMAIL:\n{text}\n\nSOURCES:\n{src}")
+        draft = write(text, src, sort["lang"])
         steps["write_s"] = round(time.time() - t2, 2)
         if not draft.get("found", False):
             action, why = "person", "documents do not answer it"

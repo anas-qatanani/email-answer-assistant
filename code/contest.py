@@ -3,8 +3,8 @@ import json, re, subprocess, sys, time, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).parent
-EMAILS = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--emails=")), "emails.json")
-MODELS = [a for a in sys.argv[1:] if not a.startswith("--")] or ["tev1:0.8b", "laya:322m-multilingual-bf16", "strands-decider:2b", "tev1:4b"]
+EMAILS = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--emails=")), "emails-100.json")
+MODELS = [a for a in sys.argv[1:] if not a.startswith("--")] or ["strands-decider:2b", "tev1:0.8b", "qwen3.5:2b"]
 CRIT = {"question": "asks for information (price, discount, delivery time, pickup, returns, damaged goods, payment, opening hours, technical advice), even if it names items or amounts",
         "order": "clearly tells us to send or deliver specific items now",
         "complaint": "angry, repeated mistakes, or demands to talk to a person",
@@ -64,5 +64,6 @@ for m in MODELS:
     ms = sorted(r["ms"] for r in rows)
     results[m] = {"kind_right": ok, "person_right": ok_p, "median_ms": ms[len(ms) // 2], "rows": rows}
     print(f"{m:30} kind {ok}/{len(emails)}  person {ok_p}/{len(emails)}  median {ms[len(ms)//2]} ms  free {free_pct()}%", flush=True)
-    old = json.loads((HERE / ("contest.json" if EMAILS == "emails.json" else "contest-100.json")).read_text()) if (HERE / ("contest.json" if EMAILS == "emails.json" else "contest-100.json")).exists() else {}
-    (HERE / ("contest.json" if EMAILS == "emails.json" else "contest-100.json")).write_text(json.dumps(old | {m: results[m]}, indent=1))
+    out = HERE / EMAILS.replace("emails", "contest")
+    old = json.loads(out.read_text()) if out.exists() else {}
+    out.write_text(json.dumps(old | {m: results[m]}, indent=1))

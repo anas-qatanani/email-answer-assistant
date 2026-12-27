@@ -67,8 +67,8 @@ ollama pull strands-decider:2b
 ollama pull qwen3-embedding:0.6b && ollama create qwen3-embedding-1k -f Modelfile.embedder
 ollama pull hf.co/unsloth/gemma-4-E4B-it-qat-GGUF:UD-Q4_K_XL && ollama create gemma4-e4b-local -f Modelfile.writer
 
-SURE=0.6 python3 run.py emails-100.json     # on this computer
-docker compose run --rm -e SURE=0.6 metrics python run.py emails-100.json   # or in Docker: the run shows up on the dashboard
+python3 run.py emails-100.json     # on this computer
+docker compose run --rm metrics python run.py emails-100.json   # or in Docker: the run shows up on the dashboard
 ```
 
 `python3 store.py` prints every run saved on this computer. Tests: `python3 test_assistant.py && python3 test_store.py && python3 test_run.py`.

@@ -4,7 +4,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import store
 
-LATEST = "run_id = (SELECT MAX(id) FROM runs)"
+LATEST = "run_id = (SELECT id FROM runs ORDER BY finished_at DESC, id DESC LIMIT 1)"  # same order as store.SUMMARY
 HELP = {
     "assistant_runs": "Test runs saved",
     "assistant_last_run_timestamp_seconds": "When the latest run finished",
@@ -52,6 +52,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_error(404)
         db = store.connect()
         try:
+            db.execute("BEGIN")  # all numbers from the same moment, also when a run is saved meanwhile
             body = render(db).encode()
         finally:
             db.close()

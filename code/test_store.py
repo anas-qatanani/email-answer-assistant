@@ -1,4 +1,4 @@
-import json
+import io, json, tempfile, threading
 from pathlib import Path
 import metrics, store
 
@@ -41,6 +41,46 @@ def test_a_bad_run_shows_in_the_metrics():
     text = metrics.render(db)
     for line in ("assistant_runs 2", "assistant_handled_wrong 1", "assistant_drafts_with_unknown_numbers 1", 'assistant_emails{action="person"} 41'):
         assert line in text.splitlines(), line
+
+
+def test_latest_is_the_newest_run_not_the_last_saved():
+    db = store.connect(":memory:")
+    for run in reversed(RUNS):
+        store.save(db, run)
+    text = metrics.render(db).splitlines()
+    want = RUNS[-1]["score"]["bars"]["0.7"]
+    assert f"assistant_last_run_timestamp_seconds {RUNS[-1]['finished_at']}" in text
+    assert f'assistant_emails{{action="draft"}} {want["action_draft"]}' in text
+
+
+def test_a_run_saved_during_a_scrape_does_not_mix_in():
+    real, path = store.summary, Path(tempfile.mkdtemp()) / "runs.db"
+    writer = store.connect(path)
+    store.save(writer, RUNS[0])
+    other = threading.Thread(target=lambda: store.save(store.connect(path), RUNS[-1]))
+
+    def summary_then_save(db):
+        out = real(db)
+        other.start()
+        other.join(0.3)
+        return out
+
+    class Fake(metrics.Handler):
+        def __init__(self): self.path, self.wfile = "/metrics", io.BytesIO()
+        def send_response(self, *a): pass
+        send_header = end_headers = send_response
+
+    old_db, store.DB, store.summary = store.DB, str(path), summary_then_save
+    try:
+        h = Fake()
+        h.do_GET()
+    finally:
+        store.DB, store.summary = old_db, real
+    other.join()
+    text = h.wfile.getvalue().decode()
+    assert f"assistant_last_run_timestamp_seconds {RUNS[0]['finished_at']}" in text
+    assert f'assistant_emails{{action="draft"}} {RUNS[0]["score"]["bars"]["0.7"]["action_draft"]}' in text
+    assert len(real(writer)) == 2
 
 
 def test_a_broken_run_is_not_half_saved():

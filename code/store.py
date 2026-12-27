@@ -28,7 +28,7 @@ SELECT r.id, r.finished_at, COUNT(*) AS emails,
   SUM(x.action <> 'person' AND x.action <> x.want_action) AS handled_wrong,
   COUNT(x.source_right) AS source_n, COALESCE(SUM(x.source_right), 0) AS source_right,
   COUNT(x.numbers_ok) AS drafts, COALESCE(SUM(x.numbers_ok = 0), 0) AS drafts_with_unknown_numbers
-FROM runs r JOIN results x ON x.run_id = r.id GROUP BY r.id ORDER BY r.id
+FROM runs r JOIN results x ON x.run_id = r.id GROUP BY r.id ORDER BY r.finished_at, r.id
 """
 
 
