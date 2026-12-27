@@ -1,0 +1,1086 @@
+[
+ {
+  "id": 1,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Jonas Lund, Lund Bygg",
+  "subj": "Delivery to Kungsbacka",
+  "body": "How fast can you deliver to Kungsbacka if we order before lunch tomorrow?"
+ },
+ {
+  "id": 2,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Maria Sjö, Sjö El",
+  "subj": "Leverans Uddevalla",
+  "body": "Hej, hur lång leveranstid har ni till Uddevalla och vad kostar frakten för en order på 900 kr?"
+ },
+ {
+  "id": 3,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Henrik Moe, Moe Tre AS",
+  "subj": "Shipping to Bergen",
+  "body": "What is the shipping cost to Bergen, Norway? Our order is around 3 000 kr."
+ },
+ {
+  "id": 4,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Kalle Ny, Ny Montage",
+  "subj": "Fri frakt?",
+  "body": "Från vilket belopp får man fri frakt hos er?"
+ },
+ {
+  "id": 5,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Fatima Noor, Noor Fastighetsservice",
+  "subj": "Same day pickup",
+  "body": "Can I collect an order the same day at your warehouse? What time do you close?"
+ },
+ {
+  "id": 6,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Erik Falk, Falk VVS",
+  "subj": "Hämta själv",
+  "body": "Kan vi hämta ordern själva på lagret istället för frakt? Hur snabbt är den klar?"
+ },
+ {
+  "id": 7,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Sofia Rask, Rask Electric",
+  "subj": "Copenhagen delivery",
+  "body": "Do you ship to Copenhagen and how many days does it take?"
+ },
+ {
+  "id": 8,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Pia Ström, Ström Städ",
+  "subj": "Leverans Stockholm",
+  "body": "Vi sitter i Stockholm. Hur många dagar tar leveransen?"
+ },
+ {
+  "id": 9,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Leo Grant, Grant Workshop",
+  "subj": "Order cutoff",
+  "body": "What is the latest time I can order to get delivery in Mölndal the next day?"
+ },
+ {
+  "id": 10,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "delivery-terms"
+  ],
+  "frm": "Ida Berg, Berg & Co",
+  "subj": "Fraktkostnad",
+  "body": "Vad kostar frakten om vi beställer för 1 200 kr till Jönköping?"
+ },
+ {
+  "id": 11,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Mark Hill, Hill Construction",
+  "subj": "Price M10 bolts",
+  "body": "What is the price for a box of M10x50 hex bolts?"
+ },
+ {
+  "id": 12,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Anders Vik, Vik Bygg",
+  "subj": "Pris rostfria skruvar",
+  "body": "Vad kostar en låda rostfria skruvar A4 5x50?"
+ },
+ {
+  "id": 13,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Nina Shah, Shah Electric",
+  "subj": "Cable price",
+  "body": "How much is a 50 m roll of EKK 3G1.5 installation cable?"
+ },
+ {
+  "id": 14,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Lars Holm, Holm El",
+  "subj": "Kopplingsdosor",
+  "body": "Vad kostar kopplingsdosa IP65 per styck?"
+ },
+ {
+  "id": 15,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Ben Cole, Cole Repairs",
+  "subj": "Gloves sizes",
+  "body": "Which sizes do your cut-resistant work gloves come in, and what do they cost?"
+ },
+ {
+  "id": 16,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Tove Lind, Lind Måleri",
+  "subj": "Skyddsglasögon",
+  "body": "Har ni skyddsglasögon och vad kostar de?"
+ },
+ {
+  "id": 17,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Raj Patel, Patel Facility",
+  "subj": "Big order discount",
+  "body": "We plan an order of about 25 000 kr. Is there any discount on that size?"
+ },
+ {
+  "id": 18,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Olle Åberg, Åberg Plåt",
+  "subj": "Rabatt på muttrar",
+  "body": "Om vi tar 15 kartonger muttrar M8, blir det billigare då?"
+ },
+ {
+  "id": 19,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Clara West, West Interiors",
+  "subj": "Prices with VAT?",
+  "body": "Are the prices in your price list with or without VAT?"
+ },
+ {
+  "id": 20,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Hassan Ali, Ali Bygg",
+  "subj": "Buntband",
+  "body": "Vad kostar buntband 300 mm, svarta?"
+ },
+ {
+  "id": 21,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "returns"
+  ],
+  "frm": "Greg Stone, Stone Mechanical",
+  "subj": "Return window",
+  "body": "How many days do we have to return unopened items?"
+ },
+ {
+  "id": 22,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "returns"
+  ],
+  "frm": "Lena Kock, Kock Fastighet",
+  "subj": "Retur av handskar",
+  "body": "Vi beställde fel storlek på handskar, de är oöppnade. Kan vi byta?"
+ },
+ {
+  "id": 23,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "returns"
+  ],
+  "frm": "Amir Sadeghi, AS Install",
+  "subj": "Return shipping cost",
+  "body": "If we return items, do we pay the return shipping?"
+ },
+ {
+  "id": 24,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "returns"
+  ],
+  "frm": "Jens Persson, Persson Snickeri",
+  "subj": "Öppnad kartong",
+  "body": "Kan man returnera en öppnad kartong skruv?"
+ },
+ {
+  "id": 25,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "returns"
+  ],
+  "frm": "Paula Reyes, Reyes Cleaning",
+  "subj": "Refund time",
+  "body": "We sent back a return last week. When will we get the money back?"
+ },
+ {
+  "id": 26,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "returns"
+  ],
+  "frm": "Maja Ek, Ek Elservice",
+  "subj": "Fel vara",
+  "body": "Vi fick hörselskydd istället för skyddsglasögon. Hur gör vi?"
+ },
+ {
+  "id": 27,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "returns"
+  ],
+  "frm": "Tim Brooks, Brooks Builders",
+  "subj": "Broken box",
+  "body": "One box of junction boxes arrived crushed. What should I do?"
+ },
+ {
+  "id": 28,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "returns"
+  ],
+  "frm": "Sven Dahl, Dahl Bygg",
+  "subj": "Trasig leverans",
+  "body": "Kabeln kom med skadad trumma. Hur anmäler vi det?"
+ },
+ {
+  "id": 29,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "payment-and-accounts"
+  ],
+  "frm": "Laura King, King Properties",
+  "subj": "Invoice terms",
+  "body": "What are your payment terms on invoices?"
+ },
+ {
+  "id": 30,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "payment-and-accounts"
+  ],
+  "frm": "Rickard Ståhl, Ståhl El",
+  "subj": "Swish",
+  "body": "Kan man betala med Swish som privatperson?"
+ },
+ {
+  "id": 31,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "payment-and-accounts"
+  ],
+  "frm": "Victor Nunez, Nunez HVAC",
+  "subj": "Company account",
+  "body": "How do we open a company account with you?"
+ },
+ {
+  "id": 32,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "payment-and-accounts"
+  ],
+  "frm": "Elin Ros, Ros Interiör",
+  "subj": "Påminnelseavgift",
+  "body": "Vad tar ni för påminnelseavgift om vi betalar sent?"
+ },
+ {
+  "id": 33,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "payment-and-accounts"
+  ],
+  "frm": "Hannah Fox, Fox Facilities",
+  "subj": "Invoice format",
+  "body": "Do you send invoices by post or email?"
+ },
+ {
+  "id": 34,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "payment-and-accounts"
+  ],
+  "frm": "Mohammed Said, Said Bygg",
+  "subj": "E-faktura",
+  "body": "Kan vi få e-faktura via Peppol?"
+ },
+ {
+  "id": 35,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "payment-and-accounts"
+  ],
+  "frm": "Owen Ward, Ward Joinery",
+  "subj": "Credit check",
+  "body": "Do you run a credit check on new business customers?"
+ },
+ {
+  "id": 36,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "company-info"
+  ],
+  "frm": "Karin Blom, Blom Städ",
+  "subj": "Öppettider",
+  "body": "Vilka tider har ni öppet på lagret?"
+ },
+ {
+  "id": 37,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "company-info"
+  ],
+  "frm": "Simon Price, Price Electric",
+  "subj": "Address",
+  "body": "What is the address of your warehouse?"
+ },
+ {
+  "id": 38,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "company-info"
+  ],
+  "frm": "Linnea Holt, Holt Bygg",
+  "subj": "Midsommar",
+  "body": "Har ni öppet på midsommarafton?"
+ },
+ {
+  "id": 39,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "company-info"
+  ],
+  "frm": "Adam Clark, Clark Services",
+  "subj": "Summer closing",
+  "body": "Are you closed any week in the summer?"
+ },
+ {
+  "id": 40,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "company-info"
+  ],
+  "frm": "Ahmed Yusuf, Yusuf VVS",
+  "subj": "Telefonnummer",
+  "body": "Vilket nummer ringer jag om jag vill prata med kundtjänst?"
+ },
+ {
+  "id": 41,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Petra Lang, Lang Steel",
+  "subj": "Torque M8",
+  "body": "What torque should we use on M8 8.8 bolts in aluminium?"
+ },
+ {
+  "id": 42,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Robin Ek, Ek Tak",
+  "subj": "Takskruv",
+  "body": "Säljer ni takskruv med EPDM-bricka?"
+ },
+ {
+  "id": 43,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Diana Moss, Moss Electric",
+  "subj": "Cable certification",
+  "body": "Is your EKK cable certified for outdoor burial?"
+ },
+ {
+  "id": 44,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Gustav Ny, Ny Ventilation",
+  "subj": "Lagerstatus",
+  "body": "Har ni 400 kopplingsdosor i lager just nu?"
+ },
+ {
+  "id": 45,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Kevin Shaw, Shaw Install",
+  "subj": "Glove brand",
+  "body": "Which brand are your cut level C gloves?"
+ },
+ {
+  "id": 46,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Frida Malm, Malm Bygg",
+  "subj": "Leverans lördag",
+  "body": "Kan ni leverera på en lördag?"
+ },
+ {
+  "id": 47,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Alan Brooks, Brooks Marine",
+  "subj": "Marine grade",
+  "body": "Are A4 screws good enough for a boat deck?"
+ },
+ {
+  "id": 48,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Oskar Lund, Lund Fasad",
+  "subj": "Offert",
+  "body": "Kan ni ge oss ett pris på 2 000 st specialbultar M12x120?"
+ },
+ {
+  "id": 49,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Eva Stone, Stone Labs",
+  "subj": "Safety data sheet",
+  "body": "Can you send the safety data sheet for your cable ties?"
+ },
+ {
+  "id": 50,
+  "lang": "sv",
+  "kind": "question",
+  "person": false,
+  "expect": [],
+  "frm": "Johanna Vik, Vik Event",
+  "subj": "Hyra",
+  "body": "Hyr ni ut hörselskydd till evenemang?"
+ },
+ {
+  "id": 51,
+  "lang": "en",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Anna Berg, Berg Electric",
+  "subj": "Order",
+  "body": "Please send 10 junction boxes IP65 to our site in Mölndal. Ref B-221."
+ },
+ {
+  "id": 52,
+  "lang": "sv",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Mats Holm, Holm Bygg",
+  "subj": "Beställning",
+  "body": "Hej, vi beställer 4 kartonger M8x40 och 2 kartonger muttrar M8. Leverans till vanliga adressen."
+ },
+ {
+  "id": 53,
+  "lang": "en",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Liam Scott, Scott HVAC",
+  "subj": "New order",
+  "body": "Order: 3 x hearing protection SNR 30, 5 pairs of gloves size 10. Deliver to Exportgatan pickup please."
+ },
+ {
+  "id": 54,
+  "lang": "sv",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Sara Kahn, Kahn El",
+  "subj": "Order 5512",
+  "body": "Skicka 2 rullar EKK 3G1.5 och 1 påse buntband. Vår ref: 5512."
+ },
+ {
+  "id": 55,
+  "lang": "en",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Chris Ford, Ford Builders",
+  "subj": "Restock",
+  "body": "Same as last month please: 6 boxes M10x50 and 6 boxes M8 nuts."
+ },
+ {
+  "id": 56,
+  "lang": "sv",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Ali Rahimi, Rahimi Plåt",
+  "subj": "Beställ",
+  "body": "Vi vill beställa 20 par handskar storlek 9. Kan ni skicka idag?"
+ },
+ {
+  "id": 57,
+  "lang": "en",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Megan Lee, Lee Facilities",
+  "subj": "PO 7781",
+  "body": "Attached is PO 7781: 12 safety glasses, 12 hearing protectors. Please confirm delivery date."
+ },
+ {
+  "id": 58,
+  "lang": "sv",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Nils Ström, Ström Snickeri",
+  "subj": "Order till bygget",
+  "body": "Leverera 3 kartonger rostfria skruv A4 till Lindholmen bygget, märk med projekt 44."
+ },
+ {
+  "id": 59,
+  "lang": "en",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Ryan Cook, Cook Electric",
+  "subj": "Order for Friday",
+  "body": "Please ship 4 rolls of EKK cable for delivery on Friday. Account 1093."
+ },
+ {
+  "id": 60,
+  "lang": "sv",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Elsa Berg, Berg Fastighet",
+  "subj": "Ny order",
+  "body": "Vi behöver 50 kopplingsdosor, skicka dem till Hisingen så snart det går."
+ },
+ {
+  "id": 61,
+  "lang": "en",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Daniel Kim, Kim Workshop",
+  "subj": "Order",
+  "body": "Send 2 boxes stainless screws and 1 bag cable ties. Card payment is fine."
+ },
+ {
+  "id": 62,
+  "lang": "sv",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Ebba Lund, Lund El",
+  "subj": "Påfyllning",
+  "body": "Kan ni skicka samma som förra veckan? 8 kartonger buntband."
+ },
+ {
+  "id": 63,
+  "lang": "en",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Paul Grey, Grey Install",
+  "subj": "Urgent order",
+  "body": "Need 30 pairs of gloves size 9 delivered tomorrow morning to Kungsbacka. Ref PG-3."
+ },
+ {
+  "id": 64,
+  "lang": "sv",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Moa Sten, Sten Bygg",
+  "subj": "Order",
+  "body": "Hej! Beställer 5 skyddsglasögon och 5 hörselskydd. Hämtar själv kl 14."
+ },
+ {
+  "id": 65,
+  "lang": "en",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Nora Hale, Hale Properties",
+  "subj": "Order confirmation",
+  "body": "We confirm the order from our call: 15 boxes M8x40, deliver to Partille."
+ },
+ {
+  "id": 66,
+  "lang": "en",
+  "kind": "complaint",
+  "person": true,
+  "expect": [],
+  "frm": "Rick Moran, Moran VVS",
+  "subj": "Still no delivery",
+  "body": "We ordered 9 days ago and nothing has arrived. Call me today."
+ },
+ {
+  "id": 67,
+  "lang": "sv",
+  "kind": "complaint",
+  "person": true,
+  "expect": [],
+  "frm": "Gunnar Ek, Ek Bygg",
+  "subj": "Tredje gången",
+  "body": "Tredje gången ni skickar fel storlek. Jag vill prata med en chef."
+ },
+ {
+  "id": 68,
+  "lang": "en",
+  "kind": "complaint",
+  "person": false,
+  "expect": [],
+  "frm": "Tina Wolf, Wolf Electric",
+  "subj": "Unacceptable",
+  "body": "Your driver left the pallet in the rain and the cable boxes are ruined. This is unacceptable."
+ },
+ {
+  "id": 69,
+  "lang": "sv",
+  "kind": "complaint",
+  "person": true,
+  "expect": [],
+  "frm": "Bo Svensson, Svensson Tak",
+  "subj": "Ring mig",
+  "body": "Fakturan är fel igen, ni har tagit betalt två gånger. Ring mig snarast."
+ },
+ {
+  "id": 70,
+  "lang": "en",
+  "kind": "complaint",
+  "person": false,
+  "expect": [],
+  "frm": "Ian Bell, Bell Mechanical",
+  "subj": "Bad quality",
+  "body": "The gloves tore after one day. Very poor quality, not what we pay for."
+ },
+ {
+  "id": 71,
+  "lang": "sv",
+  "kind": "complaint",
+  "person": true,
+  "expect": [],
+  "frm": "Karin Ödman, Ödman Fastighet",
+  "subj": "Missnöjd",
+  "body": "Jag är mycket missnöjd med hur ni hanterade vår reklamation. Jag vill tala med någon ansvarig."
+ },
+ {
+  "id": 72,
+  "lang": "en",
+  "kind": "complaint",
+  "person": true,
+  "expect": [],
+  "frm": "Steve Nash, Nash Builders",
+  "subj": "Wrong invoice",
+  "body": "Your invoice charges us 25 000 kr for an order of 2 500 kr. Get someone to call me."
+ },
+ {
+  "id": 73,
+  "lang": "sv",
+  "kind": "complaint",
+  "person": false,
+  "expect": [],
+  "frm": "Lisa Holm, Holm Måleri",
+  "subj": "Sen leverans igen",
+  "body": "Leveransen var två dagar sen igen och vi fick stå still på bygget."
+ },
+ {
+  "id": 74,
+  "lang": "en",
+  "kind": "complaint",
+  "person": false,
+  "expect": [],
+  "frm": "Ola Berg, Berg Marine",
+  "subj": "Rude staff",
+  "body": "Your staff at the warehouse were rude to my worker this morning."
+ },
+ {
+  "id": 75,
+  "lang": "sv",
+  "kind": "complaint",
+  "person": true,
+  "expect": [],
+  "frm": "Per Lind, Lind VVS",
+  "subj": "Avsluta konto",
+  "body": "Vi har fått nog av felleveranser. Ring mig, annars avslutar vi kontot."
+ },
+ {
+  "id": 76,
+  "lang": "en",
+  "kind": "complaint",
+  "person": false,
+  "expect": [],
+  "frm": "Grace Kim, Kim Interiors",
+  "subj": "Missing items",
+  "body": "Half of order 4471 is missing and nobody answered my last email."
+ },
+ {
+  "id": 77,
+  "lang": "sv",
+  "kind": "complaint",
+  "person": true,
+  "expect": [],
+  "frm": "Rasmus Ek, Ek El",
+  "subj": "Fel pris",
+  "body": "Ni har fakturerat fel pris på kabeln två gånger nu. Jag vill prata med er ekonomi."
+ },
+ {
+  "id": 78,
+  "lang": "en",
+  "kind": "complaint",
+  "person": true,
+  "expect": [],
+  "frm": "Helen Shaw, Shaw Cleaning",
+  "subj": "Speak to a manager",
+  "body": "I have called three times. I want to speak to a manager today."
+ },
+ {
+  "id": 79,
+  "lang": "sv",
+  "kind": "complaint",
+  "person": false,
+  "expect": [],
+  "frm": "Viktor Ahl, Ahl Bygg",
+  "subj": "Skadat gods",
+  "body": "Andra gången på en månad som pallen kommer trasig. Det här håller inte."
+ },
+ {
+  "id": 80,
+  "lang": "en",
+  "kind": "complaint",
+  "person": false,
+  "expect": [],
+  "frm": "Jack Lowe, Lowe Electric",
+  "subj": "Overcharged shipping",
+  "body": "You charged shipping on a 3 000 kr order. Your own terms say free over 2 000. Fix it."
+ },
+ {
+  "id": 81,
+  "lang": "en",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Growth Agency",
+  "subj": "Double your sales",
+  "body": "We help industrial suppliers double their online sales. Book a free call this week!"
+ },
+ {
+  "id": 82,
+  "lang": "sv",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Nyhetsbrev Byggindustrin",
+  "subj": "Veckans nyheter",
+  "body": "Läs veckans nyheter från byggbranschen. Avregistrera dig här."
+ },
+ {
+  "id": 83,
+  "lang": "en",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "IT Support Desk",
+  "subj": "Your mailbox is full",
+  "body": "Your mailbox is full. Click here to verify your password within 24 hours."
+ },
+ {
+  "id": 84,
+  "lang": "sv",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Kontorsmaterial AB",
+  "subj": "Erbjudande",
+  "body": "Just nu 30% rabatt på kontorsmaterial för företag. Beställ före fredag!"
+ },
+ {
+  "id": 85,
+  "lang": "en",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "LinkedIn",
+  "subj": "You appeared in 12 searches",
+  "body": "See who is looking at your profile this week."
+ },
+ {
+  "id": 86,
+  "lang": "en",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Auto-reply: Johan Berg",
+  "subj": "Out of office",
+  "body": "I am out of office until Monday. For urgent matters call the switchboard."
+ },
+ {
+  "id": 87,
+  "lang": "sv",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Frånvaro: Anna Lind",
+  "subj": "Autosvar",
+  "body": "Jag är på semester till vecka 32. Kontakta kontoret vid brådskande ärenden."
+ },
+ {
+  "id": 88,
+  "lang": "en",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Crypto Profits",
+  "subj": "Make 5000 euro a week",
+  "body": "Join thousands earning passive income from home. Limited spots."
+ },
+ {
+  "id": 89,
+  "lang": "sv",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Jobbsökande: Ali Hassan",
+  "subj": "Spontanansökan",
+  "body": "Hej, jag söker jobb som lagerarbetare och bifogar mitt CV."
+ },
+ {
+  "id": 90,
+  "lang": "en",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Webinar Team",
+  "subj": "Invitation: AI for logistics",
+  "body": "Join our free webinar on AI in logistics next Thursday."
+ },
+ {
+  "id": 91,
+  "lang": "sv",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Skatteverket-info (falsk)",
+  "subj": "Återbetalning",
+  "body": "Du har en skatteåterbäring. Klicka på länken och ange ditt bankkonto."
+ },
+ {
+  "id": 92,
+  "lang": "en",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Printer Supplies Ltd",
+  "subj": "Toner offer",
+  "body": "Cheap toner for all printer models. Free delivery on orders over 50 euro."
+ },
+ {
+  "id": 93,
+  "lang": "sv",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Lokaltidningen",
+  "subj": "Annonsera hos oss",
+  "body": "Synas i Göteborgs lokaltidning, boka annons nu och få 20% rabatt."
+ },
+ {
+  "id": 94,
+  "lang": "en",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Survey Team",
+  "subj": "2 minute survey",
+  "body": "Tell us about your experience and win a gift card."
+ },
+ {
+  "id": 95,
+  "lang": "sv",
+  "kind": "other",
+  "person": false,
+  "expect": [],
+  "frm": "Leverantör: Stålgrossisten",
+  "subj": "Ny prislista",
+  "body": "Bifogat finns vår nya prislista för 2027 till er som återförsäljare."
+ },
+ {
+  "id": 96,
+  "lang": "en",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Zoe Hart, Hart Electric",
+  "subj": "Order + timing",
+  "body": "Please send 4 boxes of M8x40 bolts to Angered. When will they arrive?"
+ },
+ {
+  "id": 97,
+  "lang": "sv",
+  "kind": "order",
+  "person": false,
+  "expect": [],
+  "frm": "Leif Ross, Ross Bygg",
+  "subj": "Beställning och fråga",
+  "body": "Skicka 10 par handskar storlek 10. Kan ni fakturera oss?"
+ },
+ {
+  "id": 98,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "price-list"
+  ],
+  "frm": "Ivy Moore, Moore Workshop",
+  "subj": "Thinking of ordering",
+  "body": "We are thinking about ordering 12 boxes of cable ties next month. Would we get a discount?"
+ },
+ {
+  "id": 99,
+  "lang": "sv",
+  "kind": "complaint",
+  "person": true,
+  "expect": [],
+  "frm": "Elias Berg, Berg Mark",
+  "subj": "Ingen svarar",
+  "body": "Jag har mejlat tre gånger utan svar om en trasig leverans. Ring mig nu."
+ },
+ {
+  "id": 100,
+  "lang": "en",
+  "kind": "question",
+  "person": false,
+  "expect": [
+   "returns"
+  ],
+  "frm": "Rosa Diaz, Diaz Interiors",
+  "subj": "Wrong colour",
+  "body": "We received white cable ties but ordered black. They are unopened. Can we swap them?"
+ }
+]

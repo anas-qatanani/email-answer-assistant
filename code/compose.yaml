@@ -1,0 +1,23 @@
+# docker compose up --build   -> dashboard on http://localhost:3000, Prometheus on http://localhost:9090
+# docker compose run --rm -e SURE=0.6 metrics python run.py emails-100.json   -> run all emails again (needs Ollama on the host)
+services:
+  metrics:
+    build: .
+    ports: ["127.0.0.1:9105:9105"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: ["runs:/data"]
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    ports: ["127.0.0.1:9090:9090"]
+    volumes: ["./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro", "./monitoring/alerts.yml:/etc/prometheus/alerts.yml:ro"]
+  grafana:
+    image: grafana/grafana:12.1.1
+    ports: ["127.0.0.1:3000:3000"]   # only this computer can open it, so viewing needs no login
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_AUTH_DISABLE_LOGIN_FORM: "true"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /dashboards/assistant.json
+    volumes: ["./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro", "./monitoring/grafana/dashboards:/dashboards:ro"]
+volumes:
+  runs:

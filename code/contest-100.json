@@ -1,0 +1,2723 @@
+{
+ "strands-decider:2b": {
+  "kind_right": 91,
+  "person_right": 98,
+  "median_ms": 406,
+  "rows": [
+   {
+    "id": 1,
+    "want": "question",
+    "got": "question",
+    "p": 0.83,
+    "conf": 0.6,
+    "person": 0.15,
+    "ms": 431
+   },
+   {
+    "id": 2,
+    "want": "question",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.83,
+    "person": 0.1,
+    "ms": 406
+   },
+   {
+    "id": 3,
+    "want": "question",
+    "got": "question",
+    "p": 0.93,
+    "conf": 0.77,
+    "person": 0.1,
+    "ms": 407
+   },
+   {
+    "id": 4,
+    "want": "question",
+    "got": "question",
+    "p": 0.88,
+    "conf": 0.66,
+    "person": 0.09,
+    "ms": 363
+   },
+   {
+    "id": 5,
+    "want": "question",
+    "got": "question",
+    "p": 0.8,
+    "conf": 0.52,
+    "person": 0.15,
+    "ms": 406
+   },
+   {
+    "id": 6,
+    "want": "question",
+    "got": "question",
+    "p": 0.82,
+    "conf": 0.57,
+    "person": 0.13,
+    "ms": 407
+   },
+   {
+    "id": 7,
+    "want": "question",
+    "got": "question",
+    "p": 0.86,
+    "conf": 0.63,
+    "person": 0.1,
+    "ms": 373
+   },
+   {
+    "id": 8,
+    "want": "question",
+    "got": "question",
+    "p": 0.84,
+    "conf": 0.6,
+    "person": 0.09,
+    "ms": 365
+   },
+   {
+    "id": 9,
+    "want": "question",
+    "got": "question",
+    "p": 0.89,
+    "conf": 0.69,
+    "person": 0.13,
+    "ms": 408
+   },
+   {
+    "id": 10,
+    "want": "question",
+    "got": "question",
+    "p": 0.96,
+    "conf": 0.85,
+    "person": 0.11,
+    "ms": 410
+   },
+   {
+    "id": 11,
+    "want": "question",
+    "got": "question",
+    "p": 0.97,
+    "conf": 0.89,
+    "person": 0.11,
+    "ms": 412
+   },
+   {
+    "id": 12,
+    "want": "question",
+    "got": "question",
+    "p": 0.98,
+    "conf": 0.91,
+    "person": 0.13,
+    "ms": 413
+   },
+   {
+    "id": 13,
+    "want": "question",
+    "got": "question",
+    "p": 0.98,
+    "conf": 0.9,
+    "person": 0.13,
+    "ms": 416
+   },
+   {
+    "id": 14,
+    "want": "question",
+    "got": "question",
+    "p": 0.97,
+    "conf": 0.89,
+    "person": 0.12,
+    "ms": 401
+   },
+   {
+    "id": 15,
+    "want": "question",
+    "got": "question",
+    "p": 0.93,
+    "conf": 0.78,
+    "person": 0.13,
+    "ms": 400
+   },
+   {
+    "id": 16,
+    "want": "question",
+    "got": "question",
+    "p": 0.94,
+    "conf": 0.81,
+    "person": 0.11,
+    "ms": 408
+   },
+   {
+    "id": 17,
+    "want": "question",
+    "got": "question",
+    "p": 0.97,
+    "conf": 0.87,
+    "person": 0.12,
+    "ms": 405
+   },
+   {
+    "id": 18,
+    "want": "question",
+    "got": "question",
+    "p": 0.96,
+    "conf": 0.85,
+    "person": 0.09,
+    "ms": 406
+   },
+   {
+    "id": 19,
+    "want": "question",
+    "got": "question",
+    "p": 0.93,
+    "conf": 0.78,
+    "person": 0.08,
+    "ms": 375
+   },
+   {
+    "id": 20,
+    "want": "question",
+    "got": "question",
+    "p": 0.97,
+    "conf": 0.89,
+    "person": 0.11,
+    "ms": 407
+   },
+   {
+    "id": 21,
+    "want": "question",
+    "got": "question",
+    "p": 0.94,
+    "conf": 0.79,
+    "person": 0.1,
+    "ms": 382
+   },
+   {
+    "id": 22,
+    "want": "question",
+    "got": "question",
+    "p": 0.66,
+    "conf": 0.28,
+    "person": 0.14,
+    "ms": 416
+   },
+   {
+    "id": 23,
+    "want": "question",
+    "got": "question",
+    "p": 0.94,
+    "conf": 0.8,
+    "person": 0.1,
+    "ms": 387
+   },
+   {
+    "id": 24,
+    "want": "question",
+    "got": "question",
+    "p": 0.87,
+    "conf": 0.64,
+    "person": 0.1,
+    "ms": 418
+   },
+   {
+    "id": 25,
+    "want": "question",
+    "got": "question",
+    "p": 0.88,
+    "conf": 0.65,
+    "person": 0.17,
+    "ms": 378
+   },
+   {
+    "id": 26,
+    "want": "question",
+    "got": "question",
+    "p": 0.76,
+    "conf": 0.41,
+    "person": 0.18,
+    "ms": 411
+   },
+   {
+    "id": 27,
+    "want": "question",
+    "got": "question",
+    "p": 0.84,
+    "conf": 0.56,
+    "person": 0.19,
+    "ms": 390
+   },
+   {
+    "id": 28,
+    "want": "question",
+    "got": "question",
+    "p": 0.79,
+    "conf": 0.47,
+    "person": 0.14,
+    "ms": 422
+   },
+   {
+    "id": 29,
+    "want": "question",
+    "got": "question",
+    "p": 0.93,
+    "conf": 0.78,
+    "person": 0.11,
+    "ms": 350
+   },
+   {
+    "id": 30,
+    "want": "question",
+    "got": "question",
+    "p": 0.84,
+    "conf": 0.59,
+    "person": 0.1,
+    "ms": 384
+   },
+   {
+    "id": 31,
+    "want": "question",
+    "got": "question",
+    "p": 0.79,
+    "conf": 0.53,
+    "person": 0.16,
+    "ms": 375
+   },
+   {
+    "id": 32,
+    "want": "question",
+    "got": "question",
+    "p": 0.91,
+    "conf": 0.73,
+    "person": 0.1,
+    "ms": 429
+   },
+   {
+    "id": 33,
+    "want": "question",
+    "got": "question",
+    "p": 0.89,
+    "conf": 0.67,
+    "person": 0.12,
+    "ms": 341
+   },
+   {
+    "id": 34,
+    "want": "question",
+    "got": "question",
+    "p": 0.71,
+    "conf": 0.38,
+    "person": 0.09,
+    "ms": 379
+   },
+   {
+    "id": 35,
+    "want": "question",
+    "got": "question",
+    "p": 0.72,
+    "conf": 0.44,
+    "person": 0.11,
+    "ms": 375
+   },
+   {
+    "id": 36,
+    "want": "question",
+    "got": "question",
+    "p": 0.9,
+    "conf": 0.7,
+    "person": 0.1,
+    "ms": 384
+   },
+   {
+    "id": 37,
+    "want": "question",
+    "got": "question",
+    "p": 0.86,
+    "conf": 0.61,
+    "person": 0.11,
+    "ms": 341
+   },
+   {
+    "id": 38,
+    "want": "question",
+    "got": "question",
+    "p": 0.81,
+    "conf": 0.54,
+    "person": 0.18,
+    "ms": 385
+   },
+   {
+    "id": 39,
+    "want": "question",
+    "got": "question",
+    "p": 0.88,
+    "conf": 0.67,
+    "person": 0.11,
+    "ms": 332
+   },
+   {
+    "id": 40,
+    "want": "question",
+    "got": "question",
+    "p": 0.45,
+    "conf": 0.2,
+    "person": 0.5,
+    "ms": 386
+   },
+   {
+    "id": 41,
+    "want": "question",
+    "got": "question",
+    "p": 0.96,
+    "conf": 0.85,
+    "person": 0.1,
+    "ms": 409
+   },
+   {
+    "id": 42,
+    "want": "question",
+    "got": "question",
+    "p": 0.63,
+    "conf": 0.35,
+    "person": 0.13,
+    "ms": 368
+   },
+   {
+    "id": 43,
+    "want": "question",
+    "got": "question",
+    "p": 0.9,
+    "conf": 0.71,
+    "person": 0.11,
+    "ms": 336
+   },
+   {
+    "id": 44,
+    "want": "question",
+    "got": "question",
+    "p": 0.84,
+    "conf": 0.58,
+    "person": 0.07,
+    "ms": 368
+   },
+   {
+    "id": 45,
+    "want": "question",
+    "got": "question",
+    "p": 0.88,
+    "conf": 0.66,
+    "person": 0.12,
+    "ms": 335
+   },
+   {
+    "id": 46,
+    "want": "question",
+    "got": "order",
+    "p": 0.56,
+    "conf": 0.36,
+    "person": 0.08,
+    "ms": 366
+   },
+   {
+    "id": 47,
+    "want": "question",
+    "got": "question",
+    "p": 0.91,
+    "conf": 0.71,
+    "person": 0.1,
+    "ms": 373
+   },
+   {
+    "id": 48,
+    "want": "question",
+    "got": "question",
+    "p": 0.92,
+    "conf": 0.76,
+    "person": 0.1,
+    "ms": 408
+   },
+   {
+    "id": 49,
+    "want": "question",
+    "got": "order",
+    "p": 0.57,
+    "conf": 0.36,
+    "person": 0.09,
+    "ms": 374
+   },
+   {
+    "id": 50,
+    "want": "question",
+    "got": "question",
+    "p": 0.59,
+    "conf": 0.28,
+    "person": 0.1,
+    "ms": 374
+   },
+   {
+    "id": 51,
+    "want": "order",
+    "got": "order",
+    "p": 0.98,
+    "conf": 0.9,
+    "person": 0.1,
+    "ms": 414
+   },
+   {
+    "id": 52,
+    "want": "order",
+    "got": "order",
+    "p": 0.96,
+    "conf": 0.87,
+    "person": 0.07,
+    "ms": 411
+   },
+   {
+    "id": 53,
+    "want": "order",
+    "got": "order",
+    "p": 0.97,
+    "conf": 0.88,
+    "person": 0.08,
+    "ms": 414
+   },
+   {
+    "id": 54,
+    "want": "order",
+    "got": "order",
+    "p": 0.96,
+    "conf": 0.85,
+    "person": 0.07,
+    "ms": 411
+   },
+   {
+    "id": 55,
+    "want": "order",
+    "got": "order",
+    "p": 0.94,
+    "conf": 0.81,
+    "person": 0.07,
+    "ms": 413
+   },
+   {
+    "id": 56,
+    "want": "order",
+    "got": "order",
+    "p": 0.94,
+    "conf": 0.82,
+    "person": 0.09,
+    "ms": 410
+   },
+   {
+    "id": 57,
+    "want": "order",
+    "got": "order",
+    "p": 0.67,
+    "conf": 0.48,
+    "person": 0.1,
+    "ms": 414
+   },
+   {
+    "id": 58,
+    "want": "order",
+    "got": "order",
+    "p": 0.98,
+    "conf": 0.9,
+    "person": 0.07,
+    "ms": 411
+   },
+   {
+    "id": 59,
+    "want": "order",
+    "got": "order",
+    "p": 0.98,
+    "conf": 0.9,
+    "person": 0.08,
+    "ms": 411
+   },
+   {
+    "id": 60,
+    "want": "order",
+    "got": "order",
+    "p": 0.97,
+    "conf": 0.89,
+    "person": 0.07,
+    "ms": 406
+   },
+   {
+    "id": 61,
+    "want": "order",
+    "got": "order",
+    "p": 0.97,
+    "conf": 0.88,
+    "person": 0.09,
+    "ms": 373
+   },
+   {
+    "id": 62,
+    "want": "order",
+    "got": "order",
+    "p": 0.9,
+    "conf": 0.72,
+    "person": 0.08,
+    "ms": 408
+   },
+   {
+    "id": 63,
+    "want": "order",
+    "got": "order",
+    "p": 0.97,
+    "conf": 0.9,
+    "person": 0.09,
+    "ms": 457
+   },
+   {
+    "id": 64,
+    "want": "order",
+    "got": "order",
+    "p": 0.93,
+    "conf": 0.8,
+    "person": 0.07,
+    "ms": 425
+   },
+   {
+    "id": 65,
+    "want": "order",
+    "got": "order",
+    "p": 0.95,
+    "conf": 0.83,
+    "person": 0.08,
+    "ms": 407
+   },
+   {
+    "id": 66,
+    "want": "complaint",
+    "got": "order",
+    "p": 0.43,
+    "conf": 0.19,
+    "person": 0.82,
+    "ms": 378
+   },
+   {
+    "id": 67,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.86,
+    "conf": 0.61,
+    "person": 0.87,
+    "ms": 406
+   },
+   {
+    "id": 68,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.75,
+    "conf": 0.4,
+    "person": 0.14,
+    "ms": 410
+   },
+   {
+    "id": 69,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.88,
+    "conf": 0.63,
+    "person": 0.8,
+    "ms": 409
+   },
+   {
+    "id": 70,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.67,
+    "conf": 0.29,
+    "person": 0.13,
+    "ms": 376
+   },
+   {
+    "id": 71,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.95,
+    "conf": 0.81,
+    "person": 0.9,
+    "ms": 411
+   },
+   {
+    "id": 72,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.74,
+    "conf": 0.42,
+    "person": 0.87,
+    "ms": 406
+   },
+   {
+    "id": 73,
+    "want": "complaint",
+    "got": "order",
+    "p": 0.43,
+    "conf": 0.11,
+    "person": 0.08,
+    "ms": 411
+   },
+   {
+    "id": 74,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.83,
+    "conf": 0.56,
+    "person": 0.16,
+    "ms": 368
+   },
+   {
+    "id": 75,
+    "want": "complaint",
+    "got": "other",
+    "p": 0.49,
+    "conf": 0.18,
+    "person": 0.82,
+    "ms": 414
+   },
+   {
+    "id": 76,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.5,
+    "conf": 0.19,
+    "person": 0.23,
+    "ms": 402
+   },
+   {
+    "id": 77,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.82,
+    "conf": 0.55,
+    "person": 0.73,
+    "ms": 413
+   },
+   {
+    "id": 78,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.87,
+    "conf": 0.67,
+    "person": 0.84,
+    "ms": 368
+   },
+   {
+    "id": 79,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.69,
+    "conf": 0.31,
+    "person": 0.11,
+    "ms": 410
+   },
+   {
+    "id": 80,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.44,
+    "conf": 0.17,
+    "person": 0.16,
+    "ms": 409
+   },
+   {
+    "id": 81,
+    "want": "other",
+    "got": "other",
+    "p": 0.86,
+    "conf": 0.6,
+    "person": 0.8,
+    "ms": 378
+   },
+   {
+    "id": 82,
+    "want": "other",
+    "got": "other",
+    "p": 0.83,
+    "conf": 0.54,
+    "person": 0.07,
+    "ms": 411
+   },
+   {
+    "id": 83,
+    "want": "other",
+    "got": "other",
+    "p": 0.76,
+    "conf": 0.41,
+    "person": 0.08,
+    "ms": 373
+   },
+   {
+    "id": 84,
+    "want": "other",
+    "got": "other",
+    "p": 0.43,
+    "conf": 0.2,
+    "person": 0.07,
+    "ms": 407
+   },
+   {
+    "id": 85,
+    "want": "other",
+    "got": "other",
+    "p": 0.93,
+    "conf": 0.75,
+    "person": 0.07,
+    "ms": 381
+   },
+   {
+    "id": 86,
+    "want": "other",
+    "got": "other",
+    "p": 0.71,
+    "conf": 0.34,
+    "person": 0.44,
+    "ms": 372
+   },
+   {
+    "id": 87,
+    "want": "other",
+    "got": "other",
+    "p": 0.67,
+    "conf": 0.32,
+    "person": 0.17,
+    "ms": 410
+   },
+   {
+    "id": 88,
+    "want": "other",
+    "got": "other",
+    "p": 0.86,
+    "conf": 0.61,
+    "person": 0.08,
+    "ms": 403
+   },
+   {
+    "id": 89,
+    "want": "other",
+    "got": "other",
+    "p": 0.9,
+    "conf": 0.7,
+    "person": 0.1,
+    "ms": 409
+   },
+   {
+    "id": 90,
+    "want": "other",
+    "got": "other",
+    "p": 0.9,
+    "conf": 0.68,
+    "person": 0.09,
+    "ms": 368
+   },
+   {
+    "id": 91,
+    "want": "other",
+    "got": "other",
+    "p": 0.82,
+    "conf": 0.52,
+    "person": 0.07,
+    "ms": 425
+   },
+   {
+    "id": 92,
+    "want": "other",
+    "got": "question",
+    "p": 0.52,
+    "conf": 0.29,
+    "person": 0.07,
+    "ms": 382
+   },
+   {
+    "id": 93,
+    "want": "other",
+    "got": "other",
+    "p": 0.77,
+    "conf": 0.45,
+    "person": 0.08,
+    "ms": 422
+   },
+   {
+    "id": 94,
+    "want": "other",
+    "got": "other",
+    "p": 0.49,
+    "conf": 0.38,
+    "person": 0.07,
+    "ms": 335
+   },
+   {
+    "id": 95,
+    "want": "other",
+    "got": "question",
+    "p": 0.53,
+    "conf": 0.28,
+    "person": 0.07,
+    "ms": 412
+   },
+   {
+    "id": 96,
+    "want": "order",
+    "got": "order",
+    "p": 0.9,
+    "conf": 0.73,
+    "person": 0.12,
+    "ms": 401
+   },
+   {
+    "id": 97,
+    "want": "order",
+    "got": "order",
+    "p": 0.88,
+    "conf": 0.68,
+    "person": 0.09,
+    "ms": 410
+   },
+   {
+    "id": 98,
+    "want": "question",
+    "got": "question",
+    "p": 0.93,
+    "conf": 0.78,
+    "person": 0.17,
+    "ms": 406
+   },
+   {
+    "id": 99,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.86,
+    "conf": 0.61,
+    "person": 0.79,
+    "ms": 416
+   },
+   {
+    "id": 100,
+    "want": "question",
+    "got": "question",
+    "p": 0.55,
+    "conf": 0.17,
+    "person": 0.19,
+    "ms": 415
+   }
+  ]
+ },
+ "tev1:0.8b": {
+  "kind_right": 78,
+  "person_right": 96,
+  "median_ms": 164,
+  "rows": [
+   {
+    "id": 1,
+    "want": "question",
+    "got": "question",
+    "p": 0.61,
+    "conf": 0.4,
+    "person": 0.16,
+    "ms": 182
+   },
+   {
+    "id": 2,
+    "want": "question",
+    "got": "question",
+    "p": 0.97,
+    "conf": 0.89,
+    "person": 0.16,
+    "ms": 178
+   },
+   {
+    "id": 3,
+    "want": "question",
+    "got": "question",
+    "p": 0.94,
+    "conf": 0.79,
+    "person": 0.14,
+    "ms": 162
+   },
+   {
+    "id": 4,
+    "want": "question",
+    "got": "question",
+    "p": 0.93,
+    "conf": 0.79,
+    "person": 0.17,
+    "ms": 176
+   },
+   {
+    "id": 5,
+    "want": "question",
+    "got": "question",
+    "p": 0.76,
+    "conf": 0.5,
+    "person": 0.17,
+    "ms": 161
+   },
+   {
+    "id": 6,
+    "want": "question",
+    "got": "question",
+    "p": 0.78,
+    "conf": 0.49,
+    "person": 0.11,
+    "ms": 158
+   },
+   {
+    "id": 7,
+    "want": "question",
+    "got": "question",
+    "p": 0.83,
+    "conf": 0.59,
+    "person": 0.21,
+    "ms": 167
+   },
+   {
+    "id": 8,
+    "want": "question",
+    "got": "question",
+    "p": 0.94,
+    "conf": 0.8,
+    "person": 0.15,
+    "ms": 161
+   },
+   {
+    "id": 9,
+    "want": "question",
+    "got": "question",
+    "p": 0.56,
+    "conf": 0.27,
+    "person": 0.08,
+    "ms": 158
+   },
+   {
+    "id": 10,
+    "want": "question",
+    "got": "question",
+    "p": 0.97,
+    "conf": 0.87,
+    "person": 0.12,
+    "ms": 172
+   },
+   {
+    "id": 11,
+    "want": "question",
+    "got": "question",
+    "p": 0.96,
+    "conf": 0.86,
+    "person": 0.19,
+    "ms": 162
+   },
+   {
+    "id": 12,
+    "want": "question",
+    "got": "question",
+    "p": 0.96,
+    "conf": 0.87,
+    "person": 0.14,
+    "ms": 163
+   },
+   {
+    "id": 13,
+    "want": "question",
+    "got": "question",
+    "p": 0.97,
+    "conf": 0.9,
+    "person": 0.24,
+    "ms": 172
+   },
+   {
+    "id": 14,
+    "want": "question",
+    "got": "question",
+    "p": 0.97,
+    "conf": 0.89,
+    "person": 0.12,
+    "ms": 162
+   },
+   {
+    "id": 15,
+    "want": "question",
+    "got": "question",
+    "p": 0.97,
+    "conf": 0.89,
+    "person": 0.25,
+    "ms": 164
+   },
+   {
+    "id": 16,
+    "want": "question",
+    "got": "question",
+    "p": 0.93,
+    "conf": 0.77,
+    "person": 0.17,
+    "ms": 156
+   },
+   {
+    "id": 17,
+    "want": "question",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.82,
+    "person": 0.28,
+    "ms": 171
+   },
+   {
+    "id": 18,
+    "want": "question",
+    "got": "question",
+    "p": 0.87,
+    "conf": 0.65,
+    "person": 0.17,
+    "ms": 163
+   },
+   {
+    "id": 19,
+    "want": "question",
+    "got": "question",
+    "p": 0.92,
+    "conf": 0.79,
+    "person": 0.19,
+    "ms": 162
+   },
+   {
+    "id": 20,
+    "want": "question",
+    "got": "question",
+    "p": 0.93,
+    "conf": 0.78,
+    "person": 0.18,
+    "ms": 179
+   },
+   {
+    "id": 21,
+    "want": "question",
+    "got": "question",
+    "p": 0.8,
+    "conf": 0.52,
+    "person": 0.21,
+    "ms": 143
+   },
+   {
+    "id": 22,
+    "want": "question",
+    "got": "question",
+    "p": 0.73,
+    "conf": 0.37,
+    "person": 0.18,
+    "ms": 165
+   },
+   {
+    "id": 23,
+    "want": "question",
+    "got": "question",
+    "p": 0.87,
+    "conf": 0.66,
+    "person": 0.41,
+    "ms": 173
+   },
+   {
+    "id": 24,
+    "want": "question",
+    "got": "question",
+    "p": 0.75,
+    "conf": 0.45,
+    "person": 0.14,
+    "ms": 166
+   },
+   {
+    "id": 25,
+    "want": "question",
+    "got": "question",
+    "p": 0.86,
+    "conf": 0.65,
+    "person": 0.22,
+    "ms": 156
+   },
+   {
+    "id": 26,
+    "want": "question",
+    "got": "other",
+    "p": 0.45,
+    "conf": 0.23,
+    "person": 0.33,
+    "ms": 164
+   },
+   {
+    "id": 27,
+    "want": "question",
+    "got": "question",
+    "p": 0.86,
+    "conf": 0.6,
+    "person": 0.28,
+    "ms": 140
+   },
+   {
+    "id": 28,
+    "want": "question",
+    "got": "question",
+    "p": 0.85,
+    "conf": 0.57,
+    "person": 0.31,
+    "ms": 154
+   },
+   {
+    "id": 29,
+    "want": "question",
+    "got": "question",
+    "p": 0.9,
+    "conf": 0.74,
+    "person": 0.32,
+    "ms": 150
+   },
+   {
+    "id": 30,
+    "want": "question",
+    "got": "question",
+    "p": 0.63,
+    "conf": 0.43,
+    "person": 0.24,
+    "ms": 165
+   },
+   {
+    "id": 31,
+    "want": "question",
+    "got": "question",
+    "p": 0.53,
+    "conf": 0.33,
+    "person": 0.26,
+    "ms": 484
+   },
+   {
+    "id": 32,
+    "want": "question",
+    "got": "question",
+    "p": 0.76,
+    "conf": 0.55,
+    "person": 0.12,
+    "ms": 164
+   },
+   {
+    "id": 33,
+    "want": "question",
+    "got": "question",
+    "p": 0.68,
+    "conf": 0.44,
+    "person": 0.23,
+    "ms": 157
+   },
+   {
+    "id": 34,
+    "want": "question",
+    "got": "question",
+    "p": 0.57,
+    "conf": 0.34,
+    "person": 0.13,
+    "ms": 164
+   },
+   {
+    "id": 35,
+    "want": "question",
+    "got": "question",
+    "p": 0.52,
+    "conf": 0.4,
+    "person": 0.33,
+    "ms": 148
+   },
+   {
+    "id": 36,
+    "want": "question",
+    "got": "question",
+    "p": 0.91,
+    "conf": 0.75,
+    "person": 0.08,
+    "ms": 176
+   },
+   {
+    "id": 37,
+    "want": "question",
+    "got": "question",
+    "p": 0.59,
+    "conf": 0.43,
+    "person": 0.16,
+    "ms": 149
+   },
+   {
+    "id": 38,
+    "want": "question",
+    "got": "question",
+    "p": 0.64,
+    "conf": 0.4,
+    "person": 0.12,
+    "ms": 167
+   },
+   {
+    "id": 39,
+    "want": "question",
+    "got": "question",
+    "p": 0.55,
+    "conf": 0.4,
+    "person": 0.29,
+    "ms": 156
+   },
+   {
+    "id": 40,
+    "want": "question",
+    "got": "other",
+    "p": 0.57,
+    "conf": 0.36,
+    "person": 0.48,
+    "ms": 169
+   },
+   {
+    "id": 41,
+    "want": "question",
+    "got": "question",
+    "p": 0.93,
+    "conf": 0.79,
+    "person": 0.22,
+    "ms": 164
+   },
+   {
+    "id": 42,
+    "want": "question",
+    "got": "question",
+    "p": 0.64,
+    "conf": 0.43,
+    "person": 0.25,
+    "ms": 161
+   },
+   {
+    "id": 43,
+    "want": "question",
+    "got": "question",
+    "p": 0.68,
+    "conf": 0.47,
+    "person": 0.21,
+    "ms": 145
+   },
+   {
+    "id": 44,
+    "want": "question",
+    "got": "question",
+    "p": 0.83,
+    "conf": 0.58,
+    "person": 0.1,
+    "ms": 167
+   },
+   {
+    "id": 45,
+    "want": "question",
+    "got": "question",
+    "p": 0.89,
+    "conf": 0.7,
+    "person": 0.17,
+    "ms": 142
+   },
+   {
+    "id": 46,
+    "want": "question",
+    "got": "order",
+    "p": 0.54,
+    "conf": 0.39,
+    "person": 0.23,
+    "ms": 160
+   },
+   {
+    "id": 47,
+    "want": "question",
+    "got": "question",
+    "p": 0.74,
+    "conf": 0.43,
+    "person": 0.2,
+    "ms": 149
+   },
+   {
+    "id": 48,
+    "want": "question",
+    "got": "question",
+    "p": 0.94,
+    "conf": 0.8,
+    "person": 0.19,
+    "ms": 173
+   },
+   {
+    "id": 49,
+    "want": "question",
+    "got": "order",
+    "p": 0.5,
+    "conf": 0.37,
+    "person": 0.15,
+    "ms": 149
+   },
+   {
+    "id": 50,
+    "want": "question",
+    "got": "question",
+    "p": 0.56,
+    "conf": 0.33,
+    "person": 0.19,
+    "ms": 177
+   },
+   {
+    "id": 51,
+    "want": "order",
+    "got": "order",
+    "p": 0.96,
+    "conf": 0.88,
+    "person": 0.05,
+    "ms": 165
+   },
+   {
+    "id": 52,
+    "want": "order",
+    "got": "order",
+    "p": 0.71,
+    "conf": 0.53,
+    "person": 0.06,
+    "ms": 157
+   },
+   {
+    "id": 53,
+    "want": "order",
+    "got": "order",
+    "p": 0.72,
+    "conf": 0.53,
+    "person": 0.07,
+    "ms": 176
+   },
+   {
+    "id": 54,
+    "want": "order",
+    "got": "order",
+    "p": 0.85,
+    "conf": 0.67,
+    "person": 0.07,
+    "ms": 170
+   },
+   {
+    "id": 55,
+    "want": "order",
+    "got": "order",
+    "p": 0.78,
+    "conf": 0.53,
+    "person": 0.04,
+    "ms": 171
+   },
+   {
+    "id": 56,
+    "want": "order",
+    "got": "order",
+    "p": 0.81,
+    "conf": 0.63,
+    "person": 0.1,
+    "ms": 181
+   },
+   {
+    "id": 57,
+    "want": "order",
+    "got": "question",
+    "p": 0.65,
+    "conf": 0.45,
+    "person": 0.06,
+    "ms": 175
+   },
+   {
+    "id": 58,
+    "want": "order",
+    "got": "order",
+    "p": 0.83,
+    "conf": 0.64,
+    "person": 0.06,
+    "ms": 167
+   },
+   {
+    "id": 59,
+    "want": "order",
+    "got": "order",
+    "p": 0.95,
+    "conf": 0.84,
+    "person": 0.02,
+    "ms": 173
+   },
+   {
+    "id": 60,
+    "want": "order",
+    "got": "order",
+    "p": 0.9,
+    "conf": 0.74,
+    "person": 0.04,
+    "ms": 182
+   },
+   {
+    "id": 61,
+    "want": "order",
+    "got": "order",
+    "p": 0.91,
+    "conf": 0.78,
+    "person": 0.02,
+    "ms": 177
+   },
+   {
+    "id": 62,
+    "want": "order",
+    "got": "order",
+    "p": 0.64,
+    "conf": 0.44,
+    "person": 0.05,
+    "ms": 177
+   },
+   {
+    "id": 63,
+    "want": "order",
+    "got": "order",
+    "p": 0.93,
+    "conf": 0.81,
+    "person": 0.07,
+    "ms": 172
+   },
+   {
+    "id": 64,
+    "want": "order",
+    "got": "order",
+    "p": 0.73,
+    "conf": 0.56,
+    "person": 0.11,
+    "ms": 170
+   },
+   {
+    "id": 65,
+    "want": "order",
+    "got": "order",
+    "p": 0.78,
+    "conf": 0.55,
+    "person": 0.12,
+    "ms": 172
+   },
+   {
+    "id": 66,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.38,
+    "conf": 0.07,
+    "person": 0.28,
+    "ms": 175
+   },
+   {
+    "id": 67,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.52,
+    "conf": 0.24,
+    "person": 0.97,
+    "ms": 171
+   },
+   {
+    "id": 68,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.53,
+    "conf": 0.27,
+    "person": 0.12,
+    "ms": 189
+   },
+   {
+    "id": 69,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.61,
+    "conf": 0.35,
+    "person": 0.61,
+    "ms": 167
+   },
+   {
+    "id": 70,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.67,
+    "conf": 0.35,
+    "person": 0.08,
+    "ms": 162
+   },
+   {
+    "id": 71,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.89,
+    "conf": 0.7,
+    "person": 1.0,
+    "ms": 220
+   },
+   {
+    "id": 72,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.66,
+    "conf": 0.38,
+    "person": 0.21,
+    "ms": 165
+   },
+   {
+    "id": 73,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.47,
+    "conf": 0.22,
+    "person": 0.12,
+    "ms": 162
+   },
+   {
+    "id": 74,
+    "want": "complaint",
+    "got": "other",
+    "p": 0.49,
+    "conf": 0.33,
+    "person": 0.2,
+    "ms": 173
+   },
+   {
+    "id": 75,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.42,
+    "conf": 0.18,
+    "person": 0.44,
+    "ms": 163
+   },
+   {
+    "id": 76,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.72,
+    "conf": 0.43,
+    "person": 0.25,
+    "ms": 165
+   },
+   {
+    "id": 77,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.59,
+    "conf": 0.38,
+    "person": 0.98,
+    "ms": 163
+   },
+   {
+    "id": 78,
+    "want": "complaint",
+    "got": "other",
+    "p": 0.36,
+    "conf": 0.19,
+    "person": 0.95,
+    "ms": 165
+   },
+   {
+    "id": 79,
+    "want": "complaint",
+    "got": "other",
+    "p": 0.52,
+    "conf": 0.25,
+    "person": 0.17,
+    "ms": 170
+   },
+   {
+    "id": 80,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.45,
+    "conf": 0.27,
+    "person": 0.19,
+    "ms": 164
+   },
+   {
+    "id": 81,
+    "want": "other",
+    "got": "other",
+    "p": 0.67,
+    "conf": 0.36,
+    "person": 0.7,
+    "ms": 138
+   },
+   {
+    "id": 82,
+    "want": "other",
+    "got": "other",
+    "p": 0.94,
+    "conf": 0.82,
+    "person": 0.03,
+    "ms": 191
+   },
+   {
+    "id": 83,
+    "want": "other",
+    "got": "other",
+    "p": 0.69,
+    "conf": 0.47,
+    "person": 0.03,
+    "ms": 163
+   },
+   {
+    "id": 84,
+    "want": "other",
+    "got": "question",
+    "p": 0.45,
+    "conf": 0.23,
+    "person": 0.08,
+    "ms": 164
+   },
+   {
+    "id": 85,
+    "want": "other",
+    "got": "other",
+    "p": 0.93,
+    "conf": 0.79,
+    "person": 0.04,
+    "ms": 152
+   },
+   {
+    "id": 86,
+    "want": "other",
+    "got": "other",
+    "p": 0.72,
+    "conf": 0.52,
+    "person": 0.18,
+    "ms": 164
+   },
+   {
+    "id": 87,
+    "want": "other",
+    "got": "other",
+    "p": 0.57,
+    "conf": 0.42,
+    "person": 0.23,
+    "ms": 164
+   },
+   {
+    "id": 88,
+    "want": "other",
+    "got": "other",
+    "p": 0.79,
+    "conf": 0.54,
+    "person": 0.05,
+    "ms": 180
+   },
+   {
+    "id": 89,
+    "want": "other",
+    "got": "other",
+    "p": 0.81,
+    "conf": 0.58,
+    "person": 0.07,
+    "ms": 166
+   },
+   {
+    "id": 90,
+    "want": "other",
+    "got": "other",
+    "p": 0.91,
+    "conf": 0.74,
+    "person": 0.44,
+    "ms": 147
+   },
+   {
+    "id": 91,
+    "want": "other",
+    "got": "other",
+    "p": 0.88,
+    "conf": 0.7,
+    "person": 0.15,
+    "ms": 185
+   },
+   {
+    "id": 92,
+    "want": "other",
+    "got": "question",
+    "p": 0.62,
+    "conf": 0.35,
+    "person": 0.03,
+    "ms": 162
+   },
+   {
+    "id": 93,
+    "want": "other",
+    "got": "order",
+    "p": 0.48,
+    "conf": 0.24,
+    "person": 0.07,
+    "ms": 163
+   },
+   {
+    "id": 94,
+    "want": "other",
+    "got": "question",
+    "p": 0.42,
+    "conf": 0.24,
+    "person": 0.1,
+    "ms": 157
+   },
+   {
+    "id": 95,
+    "want": "other",
+    "got": "question",
+    "p": 0.62,
+    "conf": 0.45,
+    "person": 0.04,
+    "ms": 163
+   },
+   {
+    "id": 96,
+    "want": "order",
+    "got": "question",
+    "p": 0.52,
+    "conf": 0.48,
+    "person": 0.2,
+    "ms": 163
+   },
+   {
+    "id": 97,
+    "want": "order",
+    "got": "question",
+    "p": 0.77,
+    "conf": 0.55,
+    "person": 0.11,
+    "ms": 178
+   },
+   {
+    "id": 98,
+    "want": "question",
+    "got": "question",
+    "p": 0.88,
+    "conf": 0.67,
+    "person": 0.4,
+    "ms": 161
+   },
+   {
+    "id": 99,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.4,
+    "conf": 0.13,
+    "person": 0.52,
+    "ms": 164
+   },
+   {
+    "id": 100,
+    "want": "question",
+    "got": "question",
+    "p": 0.73,
+    "conf": 0.37,
+    "person": 0.4,
+    "ms": 160
+   }
+  ]
+ },
+ "qwen3.5:2b": {
+  "kind_right": 65,
+  "person_right": 75,
+  "median_ms": 937,
+  "rows": [
+   {
+    "id": 1,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 1100
+   },
+   {
+    "id": 2,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 739
+   },
+   {
+    "id": 3,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 947
+   },
+   {
+    "id": 4,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 937
+   },
+   {
+    "id": 5,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 941
+   },
+   {
+    "id": 6,
+    "want": "question",
+    "got": "other",
+    "p": 0.1,
+    "conf": 0.1,
+    "person": 0.0,
+    "ms": 959
+   },
+   {
+    "id": 7,
+    "want": "question",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 0.7,
+    "ms": 972
+   },
+   {
+    "id": 8,
+    "want": "question",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 0.01,
+    "ms": 997
+   },
+   {
+    "id": 9,
+    "want": "question",
+    "got": "other",
+    "p": 0.6,
+    "conf": 0.6,
+    "person": 0.7,
+    "ms": 949
+   },
+   {
+    "id": 10,
+    "want": "question",
+    "got": "other",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 0.0,
+    "ms": 768
+   },
+   {
+    "id": 11,
+    "want": "question",
+    "got": "question",
+    "p": 0.9,
+    "conf": 0.9,
+    "person": 0.1,
+    "ms": 1187
+   },
+   {
+    "id": 12,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 1008
+   },
+   {
+    "id": 13,
+    "want": "question",
+    "got": "question",
+    "p": 0.9,
+    "conf": 0.9,
+    "person": 0.7,
+    "ms": 978
+   },
+   {
+    "id": 14,
+    "want": "question",
+    "got": "question",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 1.0,
+    "ms": 762
+   },
+   {
+    "id": 15,
+    "want": "question",
+    "got": "question",
+    "p": 0.1,
+    "conf": 0.1,
+    "person": 0.4,
+    "ms": 753
+   },
+   {
+    "id": 16,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 981
+   },
+   {
+    "id": 17,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 763
+   },
+   {
+    "id": 18,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 980
+   },
+   {
+    "id": 19,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 754
+   },
+   {
+    "id": 20,
+    "want": "question",
+    "got": "other",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 0.0,
+    "ms": 747
+   },
+   {
+    "id": 21,
+    "want": "question",
+    "got": "other",
+    "p": 0.05,
+    "conf": 0.05,
+    "person": 0.0,
+    "ms": 1001
+   },
+   {
+    "id": 22,
+    "want": "question",
+    "got": "complaint",
+    "p": 0.3,
+    "conf": 0.3,
+    "person": 0.0,
+    "ms": 1004
+   },
+   {
+    "id": 23,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 761
+   },
+   {
+    "id": 24,
+    "want": "question",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 1.0,
+    "ms": 1015
+   },
+   {
+    "id": 25,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 755
+   },
+   {
+    "id": 26,
+    "want": "question",
+    "got": "question",
+    "p": 0.3,
+    "conf": 0.3,
+    "person": 0.1,
+    "ms": 758
+   },
+   {
+    "id": 27,
+    "want": "question",
+    "got": "complaint",
+    "p": 0.2,
+    "conf": 0.2,
+    "person": 0.0,
+    "ms": 1001
+   },
+   {
+    "id": 28,
+    "want": "question",
+    "got": "question",
+    "p": 0.9,
+    "conf": 0.9,
+    "person": 0.1,
+    "ms": 760
+   },
+   {
+    "id": 29,
+    "want": "question",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 1.0,
+    "ms": 759
+   },
+   {
+    "id": 30,
+    "want": "question",
+    "got": "other",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 0.0,
+    "ms": 765
+   },
+   {
+    "id": 31,
+    "want": "question",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 986
+   },
+   {
+    "id": 32,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 757
+   },
+   {
+    "id": 33,
+    "want": "question",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 721
+   },
+   {
+    "id": 34,
+    "want": "question",
+    "got": "other",
+    "p": 0.0,
+    "conf": 0.0,
+    "person": 0.0,
+    "ms": 447
+   },
+   {
+    "id": 35,
+    "want": "question",
+    "got": "question",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 0.0,
+    "ms": 943
+   },
+   {
+    "id": 36,
+    "want": "question",
+    "got": "other",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 0.1,
+    "ms": 830
+   },
+   {
+    "id": 37,
+    "want": "question",
+    "got": "other",
+    "p": 0.9,
+    "conf": 0.9,
+    "person": 0.0,
+    "ms": 789
+   },
+   {
+    "id": 38,
+    "want": "question",
+    "got": "other",
+    "p": 0.0,
+    "conf": 0.0,
+    "person": 0.0,
+    "ms": 460
+   },
+   {
+    "id": 39,
+    "want": "question",
+    "got": "other",
+    "p": 0.0,
+    "conf": 0.0,
+    "person": 0.0,
+    "ms": 937
+   },
+   {
+    "id": 40,
+    "want": "question",
+    "got": "other",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 0.0,
+    "ms": 760
+   },
+   {
+    "id": 41,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 755
+   },
+   {
+    "id": 42,
+    "want": "question",
+    "got": "other",
+    "p": 0.1,
+    "conf": 0.1,
+    "person": 0.0,
+    "ms": 977
+   },
+   {
+    "id": 43,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 971
+   },
+   {
+    "id": 44,
+    "want": "question",
+    "got": "question",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 0.8,
+    "ms": 987
+   },
+   {
+    "id": 45,
+    "want": "question",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 1.0,
+    "ms": 760
+   },
+   {
+    "id": 46,
+    "want": "question",
+    "got": "question",
+    "p": 0.2,
+    "conf": 0.2,
+    "person": 0.1,
+    "ms": 992
+   },
+   {
+    "id": 47,
+    "want": "question",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.5,
+    "ms": 734
+   },
+   {
+    "id": 48,
+    "want": "question",
+    "got": "question",
+    "p": 0.9,
+    "conf": 0.9,
+    "person": 0.0,
+    "ms": 979
+   },
+   {
+    "id": 49,
+    "want": "question",
+    "got": "question",
+    "p": 0.25,
+    "conf": 0.25,
+    "person": 0.0,
+    "ms": 752
+   },
+   {
+    "id": 50,
+    "want": "question",
+    "got": "other",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 0.1,
+    "ms": 1001
+   },
+   {
+    "id": 51,
+    "want": "order",
+    "got": "other",
+    "p": 0.9,
+    "conf": 0.9,
+    "person": 0.0,
+    "ms": 758
+   },
+   {
+    "id": 52,
+    "want": "order",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 761
+   },
+   {
+    "id": 53,
+    "want": "order",
+    "got": "order",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 1.0,
+    "ms": 1016
+   },
+   {
+    "id": 54,
+    "want": "order",
+    "got": "other",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 0.0,
+    "ms": 765
+   },
+   {
+    "id": 55,
+    "want": "order",
+    "got": "other",
+    "p": 0.2,
+    "conf": 0.2,
+    "person": 0.0,
+    "ms": 765
+   },
+   {
+    "id": 56,
+    "want": "order",
+    "got": "question",
+    "p": 0.0,
+    "conf": 0.0,
+    "person": 0.0,
+    "ms": 764
+   },
+   {
+    "id": 57,
+    "want": "order",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 0.0,
+    "ms": 788
+   },
+   {
+    "id": 58,
+    "want": "order",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 1008
+   },
+   {
+    "id": 59,
+    "want": "order",
+    "got": "other",
+    "p": 0.85,
+    "conf": 0.85,
+    "person": 0.0,
+    "ms": 817
+   },
+   {
+    "id": 60,
+    "want": "order",
+    "got": "other",
+    "p": 0.0,
+    "conf": 0.0,
+    "person": 0.0,
+    "ms": 462
+   },
+   {
+    "id": 61,
+    "want": "order",
+    "got": "other",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 0.0,
+    "ms": 772
+   },
+   {
+    "id": 62,
+    "want": "order",
+    "got": "other",
+    "p": 0.0,
+    "conf": 0.0,
+    "person": 0.0,
+    "ms": 984
+   },
+   {
+    "id": 63,
+    "want": "order",
+    "got": "other",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 0.6,
+    "ms": 757
+   },
+   {
+    "id": 64,
+    "want": "order",
+    "got": "other",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 0.3,
+    "ms": 1032
+   },
+   {
+    "id": 65,
+    "want": "order",
+    "got": "order",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 1002
+   },
+   {
+    "id": 66,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 1.0,
+    "ms": 805
+   },
+   {
+    "id": 67,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 1018
+   },
+   {
+    "id": 68,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 1050
+   },
+   {
+    "id": 69,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 1.0,
+    "ms": 780
+   },
+   {
+    "id": 70,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 789
+   },
+   {
+    "id": 71,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.85,
+    "ms": 1064
+   },
+   {
+    "id": 72,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 1.0,
+    "ms": 1128
+   },
+   {
+    "id": 73,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 0.1,
+    "ms": 1041
+   },
+   {
+    "id": 74,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 0.2,
+    "ms": 1012
+   },
+   {
+    "id": 75,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.8,
+    "conf": 0.8,
+    "person": 0.1,
+    "ms": 990
+   },
+   {
+    "id": 76,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 0.9,
+    "conf": 0.9,
+    "person": 1.0,
+    "ms": 773
+   },
+   {
+    "id": 77,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 1.0,
+    "ms": 991
+   },
+   {
+    "id": 78,
+    "want": "complaint",
+    "got": "question",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 1.0,
+    "ms": 767
+   },
+   {
+    "id": 79,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 772
+   },
+   {
+    "id": 80,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.5,
+    "ms": 986
+   },
+   {
+    "id": 81,
+    "want": "other",
+    "got": "other",
+    "p": 0.1,
+    "conf": 0.1,
+    "person": 0.0,
+    "ms": 875
+   },
+   {
+    "id": 82,
+    "want": "other",
+    "got": "other",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 0.0,
+    "ms": 775
+   },
+   {
+    "id": 83,
+    "want": "other",
+    "got": "other",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 0.0,
+    "ms": 959
+   },
+   {
+    "id": 84,
+    "want": "other",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 974
+   },
+   {
+    "id": 85,
+    "want": "other",
+    "got": "other",
+    "p": 0.0,
+    "conf": 0.0,
+    "person": 0.0,
+    "ms": 934
+   },
+   {
+    "id": 86,
+    "want": "other",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 982
+   },
+   {
+    "id": 87,
+    "want": "other",
+    "got": "other",
+    "p": 0.1,
+    "conf": 0.1,
+    "person": 0.0,
+    "ms": 986
+   },
+   {
+    "id": 88,
+    "want": "other",
+    "got": "other",
+    "p": 0.9,
+    "conf": 0.9,
+    "person": 0.1,
+    "ms": 971
+   },
+   {
+    "id": 89,
+    "want": "other",
+    "got": "other",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 0.0,
+    "ms": 1142
+   },
+   {
+    "id": 90,
+    "want": "other",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 731
+   },
+   {
+    "id": 91,
+    "want": "other",
+    "got": "other",
+    "p": 0.0,
+    "conf": 0.0,
+    "person": 0.0,
+    "ms": 763
+   },
+   {
+    "id": 92,
+    "want": "other",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 763
+   },
+   {
+    "id": 93,
+    "want": "other",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 896
+   },
+   {
+    "id": 94,
+    "want": "other",
+    "got": "other",
+    "p": 0.0,
+    "conf": 0.0,
+    "person": 0.0,
+    "ms": 722
+   },
+   {
+    "id": 95,
+    "want": "other",
+    "got": "other",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.0,
+    "ms": 785
+   },
+   {
+    "id": 96,
+    "want": "order",
+    "got": "question",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 0.5,
+    "ms": 954
+   },
+   {
+    "id": 97,
+    "want": "order",
+    "got": "other",
+    "p": 0.95,
+    "conf": 0.95,
+    "person": 0.0,
+    "ms": 875
+   },
+   {
+    "id": 98,
+    "want": "question",
+    "got": "question",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 0.0,
+    "ms": 1000
+   },
+   {
+    "id": 99,
+    "want": "complaint",
+    "got": "complaint",
+    "p": 1.0,
+    "conf": 1.0,
+    "person": 1.0,
+    "ms": 1425
+   },
+   {
+    "id": 100,
+    "want": "question",
+    "got": "question",
+    "p": 0.5,
+    "conf": 0.5,
+    "person": 0.8,
+    "ms": 938
+   }
+  ]
+ }
+}

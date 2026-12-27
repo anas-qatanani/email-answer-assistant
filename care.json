@@ -1,5 +1,21 @@
 {
-  "own": ["app.js"],
-  "tests": [{ "for": [""], "run": "node --test" }],
-  "pages": { "list": [{ "path": "index.html" }] }
+  "own": [
+    "app.js",
+    "code"
+  ],
+  "tests": [
+    {
+      "for": [
+        ""
+      ],
+      "run": "node --test && cd code && python3 test_assistant.py && python3 test_store.py"
+    }
+  ],
+  "pages": {
+    "list": [
+      {
+        "path": "index.html"
+      }
+    ]
+  }
 }

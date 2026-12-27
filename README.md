@@ -2,6 +2,8 @@
 
 Explore 100 recorded customer emails in English and Swedish. Pick a message to see what the assistant did and why. The original run used local models on a laptop. This page replays the results without calling a model or sending any email.
 
+**See the code:** [`code/`](code/README.md) starts with one Docker command, with a Grafana dashboard.
+
 **Try it:** https://anas-qatanani.github.io/email-answer-assistant/
 
 **Original interface (32 s):** [demo.mp4](https://anas-qatanani.github.io/email-answer-assistant/demo.mp4)
@@ -37,7 +39,7 @@ Below the **confidence threshold**, a person decides. Orders go to the order flo
 - One model in memory at a time, so it runs on a 16 GB laptop next to other apps.
 - Runs in Docker too; the models stay in Ollama on the host.
 
-The source code is private. This repo holds only the demo page. Ask on a call if you want to see the code.
+The page in this folder is the demo. The code that made the results is in [`code/`](code/README.md).
 
 ---
 Built by Anas Qatanani · [AI-Driven](https://www.linkedin.com/company/ai-driven-tech) · [Book a 15-min call](https://calendly.com/anas-aidriven/15min)

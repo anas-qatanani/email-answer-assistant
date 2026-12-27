@@ -1,0 +1,16 @@
+groups:
+  - name: assistant
+    rules:
+      - alert: AssistantHandledAnEmailWrong
+        expr: assistant_handled_wrong > 0
+        annotations: {summary: "The latest run handled {{ $value }} emails that should have gone another way"}
+      - alert: DraftHasUnknownNumber
+        expr: assistant_drafts_with_unknown_numbers > 0
+        annotations: {summary: "{{ $value }} drafts have a price, time or number that is not in the sources"}
+      - alert: SortingGotWorse
+        expr: assistant_sorted_right_ratio < 0.85
+        annotations: {summary: "Only {{ $value | humanizePercentage }} of emails were sorted right"}
+      - alert: MetricsDown
+        expr: up{job="assistant"} == 0
+        for: 1m
+        annotations: {summary: "Prometheus cannot reach the assistant's metrics"}
