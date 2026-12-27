@@ -11,7 +11,7 @@ jobs:
       - uses: actions/setup-node@v5
         with: {node-version: 24}
       - run: node --test
-      - run: python test_assistant.py && python test_store.py
+      - run: python test_assistant.py && python test_store.py && python test_run.py
         working-directory: code
   containers:
     runs-on: ubuntu-latest

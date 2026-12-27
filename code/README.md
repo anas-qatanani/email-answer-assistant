@@ -71,7 +71,7 @@ SURE=0.6 python3 run.py emails-100.json     # on this computer
 docker compose run --rm -e SURE=0.6 metrics python run.py emails-100.json   # or in Docker: the run shows up on the dashboard
 ```
 
-`python3 store.py` prints every run saved on this computer. Tests: `python3 test_assistant.py && python3 test_store.py`.
+`python3 store.py` prints every run saved on this computer. Tests: `python3 test_assistant.py && python3 test_store.py && python3 test_run.py`.
 
 ## Choices
 

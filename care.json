@@ -8,7 +8,7 @@
       "for": [
         ""
       ],
-      "run": "node --test && cd code && python3 test_assistant.py && python3 test_store.py"
+      "run": "node --test && cd code && python3 test_assistant.py && python3 test_store.py && python3 test_run.py"
     }
   ],
   "pages": {

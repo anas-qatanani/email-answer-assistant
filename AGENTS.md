@@ -8,4 +8,4 @@ The public demo page: 100 recorded, made-up emails and what the assistant did wi
 - After a change to `style.css` or `app.js`, raise its `?v=` number in `index.html`, or visitors keep the old file.
 - Do not edit `runs.js` by hand: the numbers in `README.md` come from that run.
 - This repository is public: no client data, no private paths, no keys. Every name and email stays made up.
-- Test: `node --test`; for `code/` also `cd code && python3 test_assistant.py && python3 test_store.py`. Check it at phone and desktop width, in light and dark.
+- Test: `node --test`; for `code/` also `cd code && python3 test_assistant.py && python3 test_store.py && python3 test_run.py`. Check it at phone and desktop width, in light and dark.
