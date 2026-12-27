@@ -42,28 +42,38 @@ def ask(model, state):
         return json.loads(r.read())["answers"]
 
 
-emails = json.loads((HERE / EMAILS).read_text())
-results = {}
-for m in MODELS:
-    for _ in range(30):  # macOS frees an unloaded model over a few seconds
-        if free_pct() >= 40: break
-        time.sleep(2)
-    if free_pct() < 40:
-        sys.exit(f"stop: only {free_pct()}% memory free before {m}")
-    rows, ok, ok_p = [], 0, 0
-    ask(m, "warm up")  # load once, not counted
-    for e in emails:
-        if free_pct() < 20:
-            subprocess.run(["ollama", "stop", m]); sys.exit(f"stop: memory under 20% during {m}")
-        t = time.time(); a = ask(m, f"From: {e['frm']}\nSubject: {e['subj']}\n\n{e['body']}"); ms = round((time.time() - t) * 1000)
-        k = a["kind"]; want_p = e.get("person", e["id"] == 7)
-        ok += k["choice"] == e["kind"]; ok_p += (a["person"]["noul"] >= 0.5) == want_p
-        rows.append({"id": e["id"], "want": e["kind"], "got": k["choice"], "p": round(k["probabilities"][k["choice"]], 2),
-                     "conf": round(k["confidence"], 2), "person": round(a["person"]["noul"], 2), "ms": ms})
-    subprocess.run(["ollama", "stop", m], capture_output=True)
-    ms = sorted(r["ms"] for r in rows)
-    results[m] = {"kind_right": ok, "person_right": ok_p, "median_ms": ms[len(ms) // 2], "rows": rows}
-    print(f"{m:30} kind {ok}/{len(emails)}  person {ok_p}/{len(emails)}  median {ms[len(ms)//2]} ms  free {free_pct()}%", flush=True)
-    out = HERE / EMAILS.replace("emails", "contest")
-    old = json.loads(out.read_text()) if out.exists() else {}
-    out.write_text(json.dumps(old | {m: results[m]}, indent=1))
+def results_file(emails):
+    """emails-100.json -> contest-100.json; never the input itself."""
+    return HERE / f"contest-{Path(emails).stem.removeprefix('emails-')}.json"
+
+
+def main():
+    emails = json.loads((HERE / EMAILS).read_text())
+    results = {}
+    for m in MODELS:
+        for _ in range(30):  # macOS frees an unloaded model over a few seconds
+            if free_pct() >= 40: break
+            time.sleep(2)
+        if free_pct() < 40:
+            sys.exit(f"stop: only {free_pct()}% memory free before {m}")
+        rows, ok, ok_p = [], 0, 0
+        ask(m, "warm up")  # load once, not counted
+        for e in emails:
+            if free_pct() < 20:
+                subprocess.run(["ollama", "stop", m]); sys.exit(f"stop: memory under 20% during {m}")
+            t = time.time(); a = ask(m, f"From: {e['frm']}\nSubject: {e['subj']}\n\n{e['body']}"); ms = round((time.time() - t) * 1000)
+            k = a["kind"]; want_p = e.get("person", e["id"] == 7)
+            ok += k["choice"] == e["kind"]; ok_p += (a["person"]["noul"] >= 0.5) == want_p
+            rows.append({"id": e["id"], "want": e["kind"], "got": k["choice"], "p": round(k["probabilities"][k["choice"]], 2),
+                         "conf": round(k["confidence"], 2), "person": round(a["person"]["noul"], 2), "ms": ms})
+        subprocess.run(["ollama", "stop", m], capture_output=True)
+        ms = sorted(r["ms"] for r in rows)
+        results[m] = {"kind_right": ok, "person_right": ok_p, "median_ms": ms[len(ms) // 2], "rows": rows}
+        print(f"{m:30} kind {ok}/{len(emails)}  person {ok_p}/{len(emails)}  median {ms[len(ms)//2]} ms  free {free_pct()}%", flush=True)
+        out = results_file(EMAILS)
+        old = json.loads(out.read_text()) if out.exists() else {}
+        out.write_text(json.dumps(old | {m: results[m]}, indent=1))
+
+
+if __name__ == "__main__":
+    main()

@@ -83,6 +83,17 @@ def test_a_run_saved_during_a_scrape_does_not_mix_in():
     assert len(real(writer)) == 2
 
 
+def test_an_empty_run_is_refused():
+    db = store.connect(":memory:")
+    store.save(db, RUN)
+    before = metrics.render(db)
+    try:
+        store.save(db, {"score": RUN["score"], "runs": []})
+        raise AssertionError("an empty run was saved")
+    except ValueError:
+        assert metrics.render(db) == before
+
+
 def test_a_broken_run_is_not_half_saved():
     db = store.connect(":memory:")
     bad = json.loads(json.dumps(RUN))

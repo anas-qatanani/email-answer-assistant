@@ -105,7 +105,9 @@ def write(email_text, sources, lang):
         d = chat_json(WRITER, WRITE_PROMPT.format(lang=lang), f"EMAIL:\n{email_text}\n\nSOURCES:\n{sources}")
     except ValueError:
         return {"found": False, "error": "writer gave no JSON"}
-    if d.get("found") and not (isinstance(d.get("draft"), str) and d["draft"].strip()):
+    if d.get("found") is not True:  # only a real true counts, not the text "false"
+        return d | {"found": False}
+    if not (isinstance(d.get("draft"), str) and d["draft"].strip()):
         return {"found": False, "error": "writer gave no draft"}
     return d
 

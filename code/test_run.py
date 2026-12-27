@@ -1,7 +1,7 @@
 import json, os, shutil, subprocess, sys, tempfile, threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-import assistant as a, store
+import assistant as a, contest, store
 
 HERE = Path(__file__).parent
 RECORDED = json.loads(sorted((HERE / "results").glob("20*.json"))[-1].read_text())
@@ -71,11 +71,17 @@ def test_a_full_run_gives_the_recorded_score_card():
 
 def test_a_writer_without_a_draft_sends_that_email_to_a_person():
     first = next(x["email"]["id"] for x in RECORDED["runs"] if x["result"]["action"] == "draft")
-    for answer in ({"found": True}, {"found": True, "draft": ""}, {"found": True, "draft": 7}):
+    for answer in ({"found": True}, {"found": "false", "draft": "It costs 9 kr."}, {"found": True, "draft": ""}, {"found": True, "draft": 7}):
         got, _ = replay(lambda i, d: answer if i == first else d)
         actions = {x["email"]["id"]: x["result"]["action"] for x in got["runs"]}
         assert actions[first] == "person"
         assert sum(v == "draft" for v in actions.values()) == RECORDED["score"]["bars"]["0.7"]["action_draft"] - 1
+
+
+def test_the_contest_never_writes_over_its_input():
+    assert contest.results_file("emails-100.json").name == "contest-100.json"
+    for name in ("batch.json", "contest-100.json", "emails.json"):
+        assert contest.results_file(name).name not in (name, "contest-100.json")
 
 
 def test_model_answer_is_read_as_json():

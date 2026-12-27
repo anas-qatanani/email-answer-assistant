@@ -53,6 +53,8 @@ def connect(path=None):
 def save(db, data, finished_at=None):
     """Save one run (the content of results/latest.json) in one transaction. Returns the run id."""
     s = data["score"]
+    if not data["runs"]:
+        raise ValueError("a run without emails is not saved")
     with db:
         run = db.execute("INSERT INTO runs (finished_at, decider, writer, embedder) VALUES (?,?,?,?)",
                          (finished_at or data.get("finished_at") or time.time(), s["decider"], s["writer"], s["embedder"])).lastrowid
